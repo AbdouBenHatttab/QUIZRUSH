@@ -1,0 +1,252 @@
+﻿/* Polices embarquees localement : l'interface reste correcte hors ligne */
+@import '@fontsource/space-grotesk/500.css';
+@import '@fontsource/space-grotesk/600.css';
+@import '@fontsource/space-grotesk/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/jetbrains-mono/500.css';
+@import '@fontsource/jetbrains-mono/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Attention : ne pas nommer une couleur "base", cela entrerait en
+       conflit avec l'utilitaire Tailwind text-base (taille de police). */
+    --c-night: #070a14;
+    --c-surface: #0b1020;
+    --c-card: #10172a;
+    --c-elevated: #151e35;
+    --c-line: #25304a;
+    --c-purple: #8b5cf6;
+    --c-electric: #3b82f6;
+    --c-cyan: #22d3ee;
+    --c-success: #10d9a0;
+    --c-danger: #ff5263;
+    --c-warning: #ffb547;
+    --c-ink: #f8fafc;
+    --c-muted: #94a3b8;
+  }
+
+  * {
+    @apply border-line;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-night font-sans text-ink antialiased;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+
+  /* Etats de focus accessibles et coherents partout */
+  :focus-visible {
+    outline: 2px solid var(--c-cyan);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  ::selection {
+    background: rgba(139, 92, 246, 0.35);
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--c-surface);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e2942;
+    border-radius: 99px;
+    border: 2px solid var(--c-surface);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2d3a5c;
+  }
+}
+
+@layer components {
+  /* --- Conteneurs --- */
+  .shell {
+    @apply mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-8;
+  }
+
+  .panel {
+    @apply rounded-2xl border border-line/80 bg-card/80 shadow-card backdrop-blur-sm;
+  }
+
+  .panel-raised {
+    @apply rounded-2xl border border-line bg-elevated/90 shadow-card;
+  }
+
+  /* Liseré lumineux en haut des panneaux importants */
+  .panel-topline {
+    position: relative;
+    overflow: hidden;
+  }
+  .panel-topline::before {
+    content: '';
+    position: absolute;
+    inset-inline: 12%;
+    top: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.7), transparent);
+  }
+
+  /* --- Typographie --- */
+  .text-gradient {
+    @apply bg-grad-text bg-clip-text text-transparent;
+  }
+
+  .eyebrow {
+    @apply font-mono text-[11px] uppercase tracking-[0.22em] text-faint;
+  }
+
+  .section-number {
+    @apply flex h-7 w-7 items-center justify-center rounded-md border border-line bg-surface font-mono text-xs text-purple-soft;
+  }
+
+  /* --- Boutons --- */
+  .btn {
+    @apply relative inline-flex select-none items-center justify-center gap-2 rounded-xl px-5 py-3
+           font-display text-sm font-semibold transition-all duration-200 disabled:pointer-events-none
+           disabled:opacity-40;
+  }
+
+  .btn-primary {
+    @apply btn text-white shadow-lift;
+    background-image: linear-gradient(118deg, #8b5cf6 0%, #6d43e8 48%, #3b82f6 100%);
+  }
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.08);
+  }
+  .btn-primary:active {
+    transform: translateY(1px) scale(0.99);
+    filter: brightness(0.95);
+  }
+
+  /* Balayage lumineux discret sur les boutons principaux */
+  .btn-sweep {
+    overflow: hidden;
+  }
+  .btn-sweep::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 38%;
+    background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+    transform: translateX(-140%);
+    transition: transform 0.65s ease;
+  }
+  .btn-sweep:hover::after {
+    transform: translateX(260%);
+  }
+
+  .btn-secondary {
+    @apply btn border border-line bg-elevated/70 text-ink hover:border-purple/60 hover:bg-elevated;
+  }
+
+  .btn-ghost {
+    @apply btn text-muted hover:bg-white/5 hover:text-ink;
+  }
+
+  .btn-sm {
+    @apply px-3.5 py-2 text-[13px];
+  }
+
+  /* --- Champs --- */
+  .field {
+    @apply w-full rounded-xl border border-line bg-surface/90 px-4 py-3 text-[15px] text-ink
+           placeholder:text-faint transition-all duration-200;
+  }
+  .field:focus {
+    @apply border-purple/70 outline-none;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.16);
+  }
+
+  .field-code {
+    @apply field text-center font-mono text-lg uppercase tracking-[0.42em];
+  }
+
+  .label {
+    @apply mb-2 block text-[13px] font-medium text-muted;
+  }
+
+  /* --- Controles segmentes --- */
+  .segment {
+    @apply flex gap-1.5 rounded-xl border border-line bg-surface/80 p-1.5;
+  }
+
+  .segment-item {
+    @apply flex-1 rounded-lg px-3 py-2 text-center font-mono text-sm text-muted transition-all
+           duration-200 hover:bg-white/5 hover:text-ink;
+  }
+
+  .segment-item[data-active='true'] {
+    @apply bg-elevated text-ink;
+    box-shadow: inset 0 0 0 1px rgba(139, 92, 246, 0.5), 0 6px 18px -10px rgba(139, 92, 246, 0.8);
+  }
+
+  /* --- Cartes selectionnables --- */
+  .pick-card {
+    @apply relative flex flex-col gap-1 rounded-xl border border-line bg-card/70 p-3 text-left
+           transition-all duration-200 hover:-translate-y-0.5 hover:border-purple/50 hover:bg-elevated/80;
+  }
+
+  .pick-card[data-active='true'] {
+    @apply border-purple/80 bg-elevated;
+    box-shadow: 0 0 0 1px rgba(139, 92, 246, 0.45), 0 16px 40px -22px rgba(139, 92, 246, 0.95);
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-surface/80 px-3 py-1
+           font-mono text-[11px] uppercase tracking-wider text-muted;
+  }
+
+  /* --- Grille de fond --- */
+  .grid-backdrop {
+    background-image:
+      linear-gradient(rgba(37, 48, 74, 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(37, 48, 74, 0.5) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 20%, transparent 78%);
+  }
+
+  .divider {
+    @apply h-px w-full;
+    background: linear-gradient(90deg, transparent, var(--c-line), transparent);
+  }
+}
+
+/* Accessibilite : on respecte le reglage systeme de reduction des animations */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Mode "animations desactivees" (menu Reglages) */
+html[data-motion='off'] *,
+html[data-motion='off'] *::before,
+html[data-motion='off'] *::after {
+  animation: none !important;
+  transition: none !important;
+}
