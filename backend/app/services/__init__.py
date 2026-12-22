@@ -1,0 +1,1 @@
+"""Logique metier de QuizRush."""

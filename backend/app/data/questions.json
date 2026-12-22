@@ -1,0 +1,4097 @@
+[
+ {
+  "id": "culture-facile-01",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Combien de continents compte la Terre ?",
+  "options": {
+   "a": "6",
+   "b": "7",
+   "c": "5",
+   "d": "8"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-facile-02",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Quelle est la capitale de la France ?",
+  "options": {
+   "a": "Paris",
+   "b": "Lyon",
+   "c": "Marseille",
+   "d": "Bordeaux"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "culture-facile-03",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Combien de jours compte une année bissextile ?",
+  "options": {
+   "a": "367",
+   "b": "366",
+   "c": "364",
+   "d": "365"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-facile-04",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?",
+  "options": {
+   "a": "Orange",
+   "b": "Marron",
+   "c": "Vert",
+   "d": "Violet"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "culture-facile-05",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Combien de cordes possède une guitare classique ?",
+  "options": {
+   "a": "7",
+   "b": "6",
+   "c": "5",
+   "d": "4"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-facile-06",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Quel est le symbole chimique de l'eau ?",
+  "options": {
+   "a": "H2O",
+   "b": "NaCl",
+   "c": "CO2",
+   "d": "O2"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "culture-facile-07",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Combien de lettres compte l'alphabet français ?",
+  "options": {
+   "a": "28",
+   "b": "25",
+   "c": "26",
+   "d": "24"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "culture-facile-08",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Quelle est la monnaie officielle du Japon ?",
+  "options": {
+   "a": "Le won",
+   "b": "Le baht",
+   "c": "Le yen",
+   "d": "Le yuan"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "culture-facile-09",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Quel instrument sert à mesurer la température ?",
+  "options": {
+   "a": "L'altimètre",
+   "b": "Le thermomètre",
+   "c": "Le chronomètre",
+   "d": "Le baromètre"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-facile-10",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Quelle est la langue officielle du Brésil ?",
+  "options": {
+   "a": "Le français",
+   "b": "Le portugais",
+   "c": "L'anglais",
+   "d": "L'espagnol"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-facile-11",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Combien de minutes compte une heure ?",
+  "options": {
+   "a": "100",
+   "b": "60",
+   "c": "90",
+   "d": "50"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-facile-12",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Quelle est la couleur du drapeau de la Libye entre 1977 et 2011 ?",
+  "options": {
+   "a": "Vert",
+   "b": "Noir",
+   "c": "Blanc",
+   "d": "Rouge"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "culture-facile-13",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Quel est le jour qui suit immédiatement le mardi ?",
+  "options": {
+   "a": "Le lundi",
+   "b": "Le mercredi",
+   "c": "Le jeudi",
+   "d": "Le vendredi"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-facile-14",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Combien de faces possède un cube ?",
+  "options": {
+   "a": "4",
+   "b": "12",
+   "c": "8",
+   "d": "6"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-facile-15",
+  "category": "culture",
+  "difficulty": "facile",
+  "text": "Quelle est la capitale de l'Italie ?",
+  "options": {
+   "a": "Naples",
+   "b": "Milan",
+   "c": "Rome",
+   "d": "Turin"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "culture-moyen-01",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Qui a peint La Joconde ?",
+  "options": {
+   "a": "Michel-Ange",
+   "b": "Léonard de Vinci",
+   "c": "Botticelli",
+   "d": "Raphaël"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-moyen-02",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Quel est le plus long fleuve de France ?",
+  "options": {
+   "a": "Le Rhône",
+   "b": "La Seine",
+   "c": "La Garonne",
+   "d": "La Loire"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-moyen-03",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Combien de touches compte un piano standard ?",
+  "options": {
+   "a": "76",
+   "b": "88",
+   "c": "82",
+   "d": "96"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-moyen-04",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Quelle est la plus grande île du monde ?",
+  "options": {
+   "a": "La Nouvelle-Guinée",
+   "b": "Le Groenland",
+   "c": "Madagascar",
+   "d": "Bornéo"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-moyen-05",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Qui a écrit Les Misérables ?",
+  "options": {
+   "a": "Émile Zola",
+   "b": "Gustave Flaubert",
+   "c": "Honoré de Balzac",
+   "d": "Victor Hugo"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-moyen-06",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Dans quel pays le papier a-t-il été inventé ?",
+  "options": {
+   "a": "En Égypte",
+   "b": "En Chine",
+   "c": "En Inde",
+   "d": "En Grèce"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-moyen-07",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Que signifie le sigle ONU ?",
+  "options": {
+   "a": "Office national unifié",
+   "b": "Observatoire des nations unies",
+   "c": "Organisation des Nations unies",
+   "d": "Organisation nord-universelle"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "culture-moyen-08",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Quelle est la capitale de l'Australie ?",
+  "options": {
+   "a": "Perth",
+   "b": "Sydney",
+   "c": "Melbourne",
+   "d": "Canberra"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-moyen-09",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Combien de côtés possède un dodécagone ?",
+  "options": {
+   "a": "10",
+   "b": "14",
+   "c": "12",
+   "d": "20"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "culture-moyen-10",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Dans quelle ville se trouve le musée du Prado ?",
+  "options": {
+   "a": "Séville",
+   "b": "Lisbonne",
+   "c": "Barcelone",
+   "d": "Madrid"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-moyen-11",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Quel est le plus petit État du monde par la superficie ?",
+  "options": {
+   "a": "Le Vatican",
+   "b": "Monaco",
+   "c": "Nauru",
+   "d": "Saint-Marin"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "culture-moyen-12",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Qui est l'auteur du Petit Prince ?",
+  "options": {
+   "a": "Albert Camus",
+   "b": "Jules Verne",
+   "c": "Marcel Pagnol",
+   "d": "Antoine de Saint-Exupéry"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-moyen-13",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Quelle langue compte le plus de locuteurs natifs dans le monde ?",
+  "options": {
+   "a": "L'anglais",
+   "b": "L'hindi",
+   "c": "Le mandarin",
+   "d": "L'espagnol"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "culture-moyen-14",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Qui a inventé l'écriture en relief pour les aveugles ?",
+  "options": {
+   "a": "Joseph Jacquard",
+   "b": "Blaise Pascal",
+   "c": "Denis Diderot",
+   "d": "Louis Braille"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-moyen-15",
+  "category": "culture",
+  "difficulty": "moyen",
+  "text": "Combien d'étoiles figurent sur le drapeau européen ?",
+  "options": {
+   "a": "10",
+   "b": "12",
+   "c": "15",
+   "d": "27"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-difficile-01",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "En quelle année l'UNESCO a-t-elle été fondée ?",
+  "options": {
+   "a": "1951",
+   "b": "1962",
+   "c": "1919",
+   "d": "1945"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-difficile-02",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Qui a écrit le roman Le Nom de la rose ?",
+  "options": {
+   "a": "Umberto Eco",
+   "b": "Alberto Moravia",
+   "c": "Italo Calvino",
+   "d": "Primo Levi"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "culture-difficile-03",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Quel philosophe a écrit Ainsi parlait Zarathoustra ?",
+  "options": {
+   "a": "Arthur Schopenhauer",
+   "b": "Georg Hegel",
+   "c": "Emmanuel Kant",
+   "d": "Friedrich Nietzsche"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-difficile-04",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Quelle est la capitale du Kazakhstan ?",
+  "options": {
+   "a": "Bichkek",
+   "b": "Astana",
+   "c": "Tachkent",
+   "d": "Almaty"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-difficile-05",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Quelle est la plus haute chute d'eau du monde ?",
+  "options": {
+   "a": "Le Salto Angel",
+   "b": "Les chutes d'Iguazu",
+   "c": "Les chutes du Niagara",
+   "d": "Les chutes Victoria"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "culture-difficile-06",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Quel écrivain français a refusé le prix Nobel de littérature en 1964 ?",
+  "options": {
+   "a": "André Malraux",
+   "b": "Albert Camus",
+   "c": "Jean-Paul Sartre",
+   "d": "Louis Aragon"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "culture-difficile-07",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Qui a composé Les Quatre Saisons ?",
+  "options": {
+   "a": "Antonio Vivaldi",
+   "b": "Georg Friedrich Haendel",
+   "c": "Wolfgang Amadeus Mozart",
+   "d": "Jean-Sébastien Bach"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "culture-difficile-08",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "De quelle langue le mot « algèbre » est-il issu ?",
+  "options": {
+   "a": "De l'arabe",
+   "b": "Du latin",
+   "c": "Du grec",
+   "d": "Du persan"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "culture-difficile-09",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "À quel courant artistique Salvador Dalí est-il associé ?",
+  "options": {
+   "a": "Le cubisme",
+   "b": "L'expressionnisme",
+   "c": "L'impressionnisme",
+   "d": "Le surréalisme"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-difficile-10",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Quelle est la plus grande mer fermée du monde ?",
+  "options": {
+   "a": "La mer Morte",
+   "b": "La mer d'Aral",
+   "c": "La mer Caspienne",
+   "d": "La mer Noire"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "culture-difficile-11",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Qui a mis au point l'imprimerie à caractères mobiles en Europe ?",
+  "options": {
+   "a": "Galilée",
+   "b": "Johannes Gutenberg",
+   "c": "Léonard de Vinci",
+   "d": "Nicolas Copernic"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-difficile-12",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Quel traité signé en 1957 a institué la Communauté économique européenne ?",
+  "options": {
+   "a": "Le traité de Lisbonne",
+   "b": "Le traité de Maastricht",
+   "c": "Le traité de Rome",
+   "d": "Le traité de Paris"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "culture-difficile-13",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Combien de catégories de prix Nobel sont décernées chaque année ?",
+  "options": {
+   "a": "5",
+   "b": "7",
+   "c": "4",
+   "d": "6"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "culture-difficile-14",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Quel est le nom du plus ancien parlement encore en activité ?",
+  "options": {
+   "a": "Les Cortes espagnoles",
+   "b": "L'Althing islandais",
+   "c": "Le Parlement britannique",
+   "d": "Le Sénat romain"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "culture-difficile-15",
+  "category": "culture",
+  "difficulty": "difficile",
+  "text": "Quel architecte a conçu la Sagrada Família à Barcelone ?",
+  "options": {
+   "a": "Antoni Gaudí",
+   "b": "Santiago Calatrava",
+   "c": "Le Corbusier",
+   "d": "Oscar Niemeyer"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "informatique-facile-01",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Que signifie le sigle PC ?",
+  "options": {
+   "a": "Program Control",
+   "b": "Public Computer",
+   "c": "Processor Core",
+   "d": "Personal Computer"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "informatique-facile-02",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Quel périphérique sert à saisir du texte ?",
+  "options": {
+   "a": "Le clavier",
+   "b": "L'écran",
+   "c": "L'imprimante",
+   "d": "La souris"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "informatique-facile-03",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Combien de bits contient un octet ?",
+  "options": {
+   "a": "32",
+   "b": "8",
+   "c": "16",
+   "d": "4"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-facile-04",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Quel langage est utilisé pour structurer une page web ?",
+  "options": {
+   "a": "Python",
+   "b": "HTML",
+   "c": "SQL",
+   "d": "Java"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-facile-05",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Que signifie le sigle USB ?",
+  "options": {
+   "a": "Universal Serial Bus",
+   "b": "United System Board",
+   "c": "User Secure Backup",
+   "d": "Universal Storage Box"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "informatique-facile-06",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Quel système d'exploitation est développé par Microsoft ?",
+  "options": {
+   "a": "Android",
+   "b": "Windows",
+   "c": "macOS",
+   "d": "Ubuntu"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-facile-07",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Quelle extension correspond à une image ?",
+  "options": {
+   "a": ".mp3",
+   "b": ".txt",
+   "c": ".png",
+   "d": ".exe"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-facile-08",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Quel langage sert à mettre en forme une page web ?",
+  "options": {
+   "a": "JSON",
+   "b": "XML",
+   "c": "CSS",
+   "d": "PHP"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-facile-09",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Que fait le raccourci clavier Ctrl + C ?",
+  "options": {
+   "a": "Il colle",
+   "b": "Il coupe",
+   "c": "Il copie",
+   "d": "Il annule"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-facile-10",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Quel composant est appelé « le cerveau » de l'ordinateur ?",
+  "options": {
+   "a": "Le disque dur",
+   "b": "La mémoire vive",
+   "c": "Le processeur",
+   "d": "La carte graphique"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-facile-11",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Combien de méga-octets environ contient un giga-octet ?",
+  "options": {
+   "a": "512",
+   "b": "2048",
+   "c": "1024",
+   "d": "100"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-facile-12",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Quel navigateur web est développé par Mozilla ?",
+  "options": {
+   "a": "Edge",
+   "b": "Chrome",
+   "c": "Firefox",
+   "d": "Safari"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-facile-13",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Que signifie le sigle WWW ?",
+  "options": {
+   "a": "World Wide Web",
+   "b": "World Web Work",
+   "c": "Web World Wide",
+   "d": "Wide Web World"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "informatique-facile-14",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Quel type de mémoire perd son contenu quand on éteint l'ordinateur ?",
+  "options": {
+   "a": "La mémoire vive (RAM)",
+   "b": "La clé USB",
+   "c": "Le disque dur",
+   "d": "Le disque SSD"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "informatique-facile-15",
+  "category": "informatique",
+  "difficulty": "facile",
+  "text": "Quel langage de programmation utilise l'indentation pour délimiter les blocs ?",
+  "options": {
+   "a": "C",
+   "b": "Python",
+   "c": "Java",
+   "d": "PHP"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-moyen-01",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quel port est utilisé par défaut par le protocole HTTPS ?",
+  "options": {
+   "a": "80",
+   "b": "22",
+   "c": "8080",
+   "d": "443"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "informatique-moyen-02",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quelle famille de bases de données regroupe Redis et MongoDB ?",
+  "options": {
+   "a": "Les tableurs",
+   "b": "Les bases NoSQL",
+   "c": "Les entrepôts de données",
+   "d": "Les bases relationnelles"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-moyen-03",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quelle commande Git enregistre les modifications dans l'historique local ?",
+  "options": {
+   "a": "git fetch",
+   "b": "git commit",
+   "c": "git push",
+   "d": "git clone"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-moyen-04",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quel modèle de données Redis utilise-t-il principalement ?",
+  "options": {
+   "a": "Document",
+   "b": "Colonnes",
+   "c": "Clé-valeur",
+   "d": "Graphe"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-moyen-05",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quel protocole permet une communication bidirectionnelle persistante dans le navigateur ?",
+  "options": {
+   "a": "FTP",
+   "b": "DNS",
+   "c": "WebSocket",
+   "d": "SMTP"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-moyen-06",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "En SQL, quelle clause permet de filtrer les lignes d'une requête ?",
+  "options": {
+   "a": "ORDER BY",
+   "b": "WHERE",
+   "c": "GROUP BY",
+   "d": "JOIN"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-moyen-07",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Que signifie le sigle API ?",
+  "options": {
+   "a": "Automatic Program Install",
+   "b": "Advanced Protocol Interface",
+   "c": "Application Programming Interface",
+   "d": "Applied Process Integration"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-moyen-08",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quel outil permet d'exécuter une application dans un conteneur isolé ?",
+  "options": {
+   "a": "Docker",
+   "b": "Maven",
+   "c": "Webpack",
+   "d": "Jenkins"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "informatique-moyen-09",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quelle structure de données fonctionne selon le principe « dernier entré, premier sorti » ?",
+  "options": {
+   "a": "La file",
+   "b": "La liste chaînée",
+   "c": "La pile",
+   "d": "L'arbre binaire"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-moyen-10",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quel code HTTP indique qu'une ressource est introuvable ?",
+  "options": {
+   "a": "301",
+   "b": "404",
+   "c": "500",
+   "d": "200"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-moyen-11",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quelle bibliothèque JavaScript est développée par Meta pour construire des interfaces ?",
+  "options": {
+   "a": "React",
+   "b": "Svelte",
+   "c": "Vue",
+   "d": "Angular"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "informatique-moyen-12",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Dans Redis, quelle commande incrémente le score d'un membre d'un Sorted Set ?",
+  "options": {
+   "a": "HINCRBY",
+   "b": "ZINCRBY",
+   "c": "INCR",
+   "d": "SADD"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-moyen-13",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quel format texte est le plus utilisé pour échanger des données entre une API et un navigateur ?",
+  "options": {
+   "a": "YAML",
+   "b": "JSON",
+   "c": "INI",
+   "d": "CSV"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-moyen-14",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quelle adresse IP désigne toujours la machine locale ?",
+  "options": {
+   "a": "255.255.255.0",
+   "b": "10.0.0.1",
+   "c": "127.0.0.1",
+   "d": "192.168.0.1"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-moyen-15",
+  "category": "informatique",
+  "difficulty": "moyen",
+  "text": "Quel framework Python est utilisé pour créer des API asynchrones modernes ?",
+  "options": {
+   "a": "Django",
+   "b": "Tornado",
+   "c": "Flask",
+   "d": "FastAPI"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "informatique-difficile-01",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Quelle est la complexité moyenne de l'algorithme de tri rapide (quicksort) ?",
+  "options": {
+   "a": "O(n log n)",
+   "b": "O(n)",
+   "c": "O(log n)",
+   "d": "O(n²)"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "informatique-difficile-02",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Quel mécanisme Redis permet d'exécuter plusieurs commandes de façon atomique côté serveur ?",
+  "options": {
+   "a": "La réplication",
+   "b": "Le keyspace",
+   "c": "Le script Lua",
+   "d": "Le pipeline"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-difficile-03",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Que garantit la propriété « I » de l'acronyme ACID ?",
+  "options": {
+   "a": "L'intégrité des index",
+   "b": "L'isolation des transactions",
+   "c": "L'indexation automatique",
+   "d": "L'immutabilité des données"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-difficile-04",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Dans le théorème CAP, que désigne la lettre P ?",
+  "options": {
+   "a": "Persistance",
+   "b": "Tolérance au partitionnement",
+   "c": "Performance",
+   "d": "Parallélisme"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-difficile-05",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Quel mode de persistance de Redis enregistre chaque commande d'écriture dans un journal ?",
+  "options": {
+   "a": "AOF",
+   "b": "RDB",
+   "c": "LRU",
+   "d": "WAL"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "informatique-difficile-06",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Quelle structure de données est utilisée par un système de fichiers pour accélérer la recherche par clé triée ?",
+  "options": {
+   "a": "La liste chaînée",
+   "b": "La table de hachage",
+   "c": "Le tas binaire",
+   "d": "L'arbre B"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "informatique-difficile-07",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "En Python, que retourne l'expression `type(lambda x: x)` ?",
+  "options": {
+   "a": "builtin_function_or_method",
+   "b": "function",
+   "c": "method",
+   "d": "callable"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-difficile-08",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Quel algorithme de chiffrement est asymétrique ?",
+  "options": {
+   "a": "DES",
+   "b": "RSA",
+   "c": "Blowfish",
+   "d": "AES"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-difficile-09",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Quelle commande Redis permet de parcourir les clés sans bloquer le serveur ?",
+  "options": {
+   "a": "KEYS",
+   "b": "DUMP",
+   "c": "SCAN",
+   "d": "INFO"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-difficile-10",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Quel est le nombre maximal de connexions TCP simultanées sur un même port serveur, en théorie ?",
+  "options": {
+   "a": "65 535 au total",
+   "b": "Limité par le quadruplet IP/port source et destination",
+   "c": "1024",
+   "d": "1 par adresse IP"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "informatique-difficile-11",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Dans un modèle MVC, quel composant contient la logique de présentation ?",
+  "options": {
+   "a": "Le routeur",
+   "b": "Le modèle",
+   "c": "Le contrôleur",
+   "d": "La vue"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "informatique-difficile-12",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Quelle commande Redis supprime automatiquement une clé après un délai donné ?",
+  "options": {
+   "a": "EXPIRE",
+   "b": "DEL",
+   "c": "PERSIST",
+   "d": "UNLINK"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "informatique-difficile-13",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Quel paradigme décrit une fonction sans effet de bord qui retourne toujours le même résultat ?",
+  "options": {
+   "a": "La fonction virtuelle",
+   "b": "La fonction anonyme",
+   "c": "La fonction pure",
+   "d": "La fonction récursive"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-difficile-14",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Quelle technique répartit les données d'une base sur plusieurs serveurs ?",
+  "options": {
+   "a": "La réplication",
+   "b": "La journalisation",
+   "c": "Le sharding",
+   "d": "La normalisation"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "informatique-difficile-15",
+  "category": "informatique",
+  "difficulty": "difficile",
+  "text": "Dans Redis, quelle commande retourne le rang d'un membre du meilleur au moins bon score ?",
+  "options": {
+   "a": "ZCOUNT",
+   "b": "ZRANK",
+   "c": "ZSCORE",
+   "d": "ZREVRANK"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-facile-01",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quelle planète est surnommée la planète rouge ?",
+  "options": {
+   "a": "Mercure",
+   "b": "Vénus",
+   "c": "Mars",
+   "d": "Jupiter"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-facile-02",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "À quelle température l'eau bout-elle au niveau de la mer ?",
+  "options": {
+   "a": "110 °C",
+   "b": "90 °C",
+   "c": "100 °C",
+   "d": "120 °C"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-facile-03",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quel organe pompe le sang dans le corps humain ?",
+  "options": {
+   "a": "Le foie",
+   "b": "Le cœur",
+   "c": "Le poumon",
+   "d": "Le rein"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-facile-04",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+  "options": {
+   "a": "Le dioxyde de carbone",
+   "b": "L'oxygène",
+   "c": "L'hydrogène",
+   "d": "L'azote"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sciences-facile-05",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Combien de dents possède un adulte humain en moyenne ?",
+  "options": {
+   "a": "24",
+   "b": "32",
+   "c": "28",
+   "d": "36"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-facile-06",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quel est le satellite naturel de la Terre ?",
+  "options": {
+   "a": "Titan",
+   "b": "Phobos",
+   "c": "Europe",
+   "d": "La Lune"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-facile-07",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quel métal est liquide à température ambiante ?",
+  "options": {
+   "a": "Le mercure",
+   "b": "Le zinc",
+   "c": "L'étain",
+   "d": "Le plomb"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sciences-facile-08",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quel animal terrestre est le plus rapide ?",
+  "options": {
+   "a": "L'antilope",
+   "b": "Le lion",
+   "c": "Le cheval",
+   "d": "Le guépard"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-facile-09",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quel est le plus grand organe du corps humain ?",
+  "options": {
+   "a": "L'intestin",
+   "b": "La peau",
+   "c": "Le cerveau",
+   "d": "Le foie"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-facile-10",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quelle force nous maintient au sol ?",
+  "options": {
+   "a": "La gravité",
+   "b": "La pression",
+   "c": "L'inertie",
+   "d": "Le magnétisme"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sciences-facile-11",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Combien de planètes compte le système solaire ?",
+  "options": {
+   "a": "8",
+   "b": "10",
+   "c": "7",
+   "d": "9"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sciences-facile-12",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quel est le symbole chimique de l'oxygène ?",
+  "options": {
+   "a": "Ox",
+   "b": "On",
+   "c": "Og",
+   "d": "O"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-facile-13",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "De quel groupe d'animaux fait partie la grenouille ?",
+  "options": {
+   "a": "Les mammifères",
+   "b": "Les amphibiens",
+   "c": "Les poissons",
+   "d": "Les reptiles"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-facile-14",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quelle est l'étoile la plus proche de la Terre ?",
+  "options": {
+   "a": "Proxima du Centaure",
+   "b": "Sirius",
+   "c": "L'étoile Polaire",
+   "d": "Le Soleil"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-facile-15",
+  "category": "sciences",
+  "difficulty": "facile",
+  "text": "Quel appareil permet d'observer les objets très petits ?",
+  "options": {
+   "a": "Le périscope",
+   "b": "Le stéthoscope",
+   "c": "Le télescope",
+   "d": "Le microscope"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-moyen-01",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quel est le symbole chimique du fer ?",
+  "options": {
+   "a": "Fr",
+   "b": "Fe",
+   "c": "Ir",
+   "d": "F"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-moyen-02",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Combien de chromosomes possède une cellule humaine normale ?",
+  "options": {
+   "a": "48",
+   "b": "44",
+   "c": "46",
+   "d": "23"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-moyen-03",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quelle est l'unité de mesure de la force dans le système international ?",
+  "options": {
+   "a": "Le newton",
+   "b": "Le joule",
+   "c": "Le pascal",
+   "d": "Le watt"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sciences-moyen-04",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quel scientifique a formulé la théorie de la relativité restreinte ?",
+  "options": {
+   "a": "Isaac Newton",
+   "b": "Niels Bohr",
+   "c": "Max Planck",
+   "d": "Albert Einstein"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-moyen-05",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quelle partie de la cellule contient l'ADN ?",
+  "options": {
+   "a": "Le cytoplasme",
+   "b": "Le noyau",
+   "c": "La membrane",
+   "d": "Le ribosome"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-moyen-06",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quel gaz représente environ 78 % de l'atmosphère terrestre ?",
+  "options": {
+   "a": "L'azote",
+   "b": "L'oxygène",
+   "c": "Le dioxyde de carbone",
+   "d": "L'argon"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sciences-moyen-07",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quelle est la vitesse de la lumière dans le vide, en valeur approchée ?",
+  "options": {
+   "a": "300 000 km/s",
+   "b": "500 000 km/s",
+   "c": "150 000 km/s",
+   "d": "200 000 km/s"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sciences-moyen-08",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quel élément chimique a pour numéro atomique 1 ?",
+  "options": {
+   "a": "Le carbone",
+   "b": "L'hélium",
+   "c": "Le lithium",
+   "d": "L'hydrogène"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-moyen-09",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quelle maladie est causée par un manque de vitamine C ?",
+  "options": {
+   "a": "Le rachitisme",
+   "b": "Le béribéri",
+   "c": "Le scorbut",
+   "d": "L'anémie"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-moyen-10",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quel est l'état de la matière où les particules sont ionisées ?",
+  "options": {
+   "a": "Le solide",
+   "b": "Le liquide",
+   "c": "Le plasma",
+   "d": "Le gaz"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-moyen-11",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quelle planète possède les anneaux les plus visibles ?",
+  "options": {
+   "a": "Uranus",
+   "b": "Saturne",
+   "c": "Neptune",
+   "d": "Jupiter"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-moyen-12",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quelle grandeur mesure-t-on en pascals ?",
+  "options": {
+   "a": "La fréquence",
+   "b": "La pression",
+   "c": "La puissance",
+   "d": "L'énergie"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-moyen-13",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quel est le pH d'une solution neutre à 25 °C ?",
+  "options": {
+   "a": "0",
+   "b": "1",
+   "c": "7",
+   "d": "14"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-moyen-14",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Quel savant a découvert la pénicilline ?",
+  "options": {
+   "a": "Robert Koch",
+   "b": "Louis Pasteur",
+   "c": "Alexander Fleming",
+   "d": "Edward Jenner"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-moyen-15",
+  "category": "sciences",
+  "difficulty": "moyen",
+  "text": "Combien de paires de côtes possède le corps humain en général ?",
+  "options": {
+   "a": "14",
+   "b": "12",
+   "c": "11",
+   "d": "10"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-difficile-01",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quelle particule porte une charge électrique négative ?",
+  "options": {
+   "a": "Le proton",
+   "b": "Le photon",
+   "c": "L'électron",
+   "d": "Le neutron"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-difficile-02",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quel est le nom de l'enzyme qui copie l'ADN lors de la réplication ?",
+  "options": {
+   "a": "L'ADN polymérase",
+   "b": "L'ARN polymérase",
+   "c": "L'hélicase",
+   "d": "La ligase"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sciences-difficile-03",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quelle loi relie la pression et le volume d'un gaz à température constante ?",
+  "options": {
+   "a": "La loi de Charles",
+   "b": "La loi de Gay-Lussac",
+   "c": "La loi de Boyle-Mariotte",
+   "d": "La loi d'Avogadro"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-difficile-04",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quelle est l'unité de mesure de la radioactivité dans le système international ?",
+  "options": {
+   "a": "Le sievert",
+   "b": "Le curie",
+   "c": "Le becquerel",
+   "d": "Le gray"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-difficile-05",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quel phénomène explique le décalage vers le rouge des galaxies lointaines ?",
+  "options": {
+   "a": "La rotation galactique",
+   "b": "L'expansion de l'univers",
+   "c": "La réfraction atmosphérique",
+   "d": "L'absorption interstellaire"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-difficile-06",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Combien d'éléments chimiques le tableau périodique compte-t-il officiellement aujourd'hui ?",
+  "options": {
+   "a": "112",
+   "b": "118",
+   "c": "120",
+   "d": "103"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-difficile-07",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quelle structure du cerveau joue un rôle central dans la mémoire à long terme ?",
+  "options": {
+   "a": "Le cervelet",
+   "b": "L'hypophyse",
+   "c": "Le thalamus",
+   "d": "L'hippocampe"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-difficile-08",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quel est le nom du processus par lequel une cellule se divise en deux cellules identiques ?",
+  "options": {
+   "a": "La méiose",
+   "b": "L'apoptose",
+   "c": "La fécondation",
+   "d": "La mitose"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-difficile-09",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quelle est la deuxième loi de la thermodynamique ?",
+  "options": {
+   "a": "La température absolue ne peut être atteinte",
+   "b": "L'entropie d'un système isolé ne diminue jamais",
+   "c": "La chaleur est proportionnelle à la masse",
+   "d": "L'énergie se conserve toujours"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sciences-difficile-10",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quel élément est le plus abondant dans la croûte terrestre ?",
+  "options": {
+   "a": "L'oxygène",
+   "b": "Le fer",
+   "c": "Le silicium",
+   "d": "L'aluminium"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sciences-difficile-11",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quelle unité astronomique correspond à environ 9 460 milliards de kilomètres ?",
+  "options": {
+   "a": "Le parsec",
+   "b": "Le rayon solaire",
+   "c": "L'unité astronomique",
+   "d": "L'année-lumière"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-difficile-12",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quel chercheur a établi la classification périodique des éléments ?",
+  "options": {
+   "a": "Marie Curie",
+   "b": "Antoine Lavoisier",
+   "c": "Dmitri Mendeleïev",
+   "d": "John Dalton"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-difficile-13",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quel type de roche se forme par refroidissement du magma ?",
+  "options": {
+   "a": "La roche sédimentaire",
+   "b": "La roche calcaire",
+   "c": "La roche métamorphique",
+   "d": "La roche magmatique"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sciences-difficile-14",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quelle molécule transporte l'oxygène dans le sang ?",
+  "options": {
+   "a": "L'albumine",
+   "b": "La kératine",
+   "c": "L'hémoglobine",
+   "d": "La myoglobine"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sciences-difficile-15",
+  "category": "sciences",
+  "difficulty": "difficile",
+  "text": "Quel est le nom du point d'un trou noir au-delà duquel rien ne peut s'échapper ?",
+  "options": {
+   "a": "La limite de Roche",
+   "b": "L'horizon des événements",
+   "c": "Le disque d'accrétion",
+   "d": "La singularité"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-facile-01",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quel est le plus grand océan du monde ?",
+  "options": {
+   "a": "L'océan Arctique",
+   "b": "L'océan Indien",
+   "c": "L'océan Atlantique",
+   "d": "L'océan Pacifique"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-facile-02",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Dans quel pays se trouve la tour Eiffel ?",
+  "options": {
+   "a": "En Suisse",
+   "b": "En Italie",
+   "c": "En France",
+   "d": "En Belgique"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "geographie-facile-03",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quelle est la capitale de l'Espagne ?",
+  "options": {
+   "a": "Madrid",
+   "b": "Barcelone",
+   "c": "Séville",
+   "d": "Valence"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "geographie-facile-04",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Sur quel continent se trouve l'Égypte ?",
+  "options": {
+   "a": "En Asie",
+   "b": "En Europe",
+   "c": "En Afrique",
+   "d": "En Amérique"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "geographie-facile-05",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quelle est la capitale de la Tunisie ?",
+  "options": {
+   "a": "Sfax",
+   "b": "Tunis",
+   "c": "Sousse",
+   "d": "Bizerte"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-facile-06",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quel pays a la forme d'une botte ?",
+  "options": {
+   "a": "La Croatie",
+   "b": "La Grèce",
+   "c": "L'Italie",
+   "d": "Le Portugal"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "geographie-facile-07",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quel désert est le plus vaste désert chaud du monde ?",
+  "options": {
+   "a": "Le Kalahari",
+   "b": "Le Sahara",
+   "c": "Le Gobi",
+   "d": "L'Atacama"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-facile-08",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quelle mer borde la Tunisie ?",
+  "options": {
+   "a": "La mer Rouge",
+   "b": "La mer Méditerranée",
+   "c": "La mer Noire",
+   "d": "La mer Caspienne"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-facile-09",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quelle est la capitale du Royaume-Uni ?",
+  "options": {
+   "a": "Dublin",
+   "b": "Londres",
+   "c": "Manchester",
+   "d": "Édimbourg"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-facile-10",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quel fleuve traverse Paris ?",
+  "options": {
+   "a": "La Loire",
+   "b": "La Seine",
+   "c": "Le Rhône",
+   "d": "La Garonne"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-facile-11",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quel est le pays le plus peuplé du monde ?",
+  "options": {
+   "a": "Les États-Unis",
+   "b": "La Chine",
+   "c": "L'Indonésie",
+   "d": "L'Inde"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-facile-12",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quel continent est entièrement recouvert de glace ?",
+  "options": {
+   "a": "L'Europe",
+   "b": "L'Océanie",
+   "c": "L'Antarctique",
+   "d": "L'Asie"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "geographie-facile-13",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quelle est la capitale de l'Allemagne ?",
+  "options": {
+   "a": "Berlin",
+   "b": "Munich",
+   "c": "Hambourg",
+   "d": "Francfort"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "geographie-facile-14",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Dans quel pays se trouve le Colisée ?",
+  "options": {
+   "a": "En Espagne",
+   "b": "En Turquie",
+   "c": "En Italie",
+   "d": "En Grèce"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "geographie-facile-15",
+  "category": "geographie",
+  "difficulty": "facile",
+  "text": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+  "options": {
+   "a": "Les Carpates",
+   "b": "Les Alpes",
+   "c": "Le Jura",
+   "d": "Les Pyrénées"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-moyen-01",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quel est le plus long fleuve d'Afrique ?",
+  "options": {
+   "a": "Le Nil",
+   "b": "Le Zambèze",
+   "c": "Le Niger",
+   "d": "Le Congo"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "geographie-moyen-02",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quelle est la capitale du Canada ?",
+  "options": {
+   "a": "Toronto",
+   "b": "Montréal",
+   "c": "Vancouver",
+   "d": "Ottawa"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-moyen-03",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quel pays compte le plus grand nombre d'îles au monde ?",
+  "options": {
+   "a": "Le Canada",
+   "b": "Les Philippines",
+   "c": "L'Indonésie",
+   "d": "La Suède"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-moyen-04",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quelle est la plus haute montagne du monde ?",
+  "options": {
+   "a": "Le K2",
+   "b": "Le Kilimandjaro",
+   "c": "Le mont Blanc",
+   "d": "L'Everest"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-moyen-05",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Dans quel pays se trouve la ville de Marrakech ?",
+  "options": {
+   "a": "En Algérie",
+   "b": "En Libye",
+   "c": "En Tunisie",
+   "d": "Au Maroc"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-moyen-06",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quel détroit sépare l'Europe de l'Afrique à son point le plus étroit ?",
+  "options": {
+   "a": "Le canal de Suez",
+   "b": "Le Bosphore",
+   "c": "Le détroit de Gibraltar",
+   "d": "Le détroit de Messine"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "geographie-moyen-07",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quelle est la capitale de l'Argentine ?",
+  "options": {
+   "a": "Lima",
+   "b": "Montevideo",
+   "c": "Santiago",
+   "d": "Buenos Aires"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-moyen-08",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quel pays européen a le plus de frontières terrestres ?",
+  "options": {
+   "a": "La France",
+   "b": "L'Allemagne",
+   "c": "La Russie",
+   "d": "La Pologne"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "geographie-moyen-09",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quel est le plus grand lac d'Afrique ?",
+  "options": {
+   "a": "Le lac Tanganyika",
+   "b": "Le lac Tchad",
+   "c": "Le lac Malawi",
+   "d": "Le lac Victoria"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-moyen-10",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quelle ville est traversée par le Bosphore ?",
+  "options": {
+   "a": "Beyrouth",
+   "b": "Athènes",
+   "c": "Le Caire",
+   "d": "Istanbul"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-moyen-11",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quel pays d'Amérique du Sud est le plus étendu ?",
+  "options": {
+   "a": "Le Brésil",
+   "b": "La Colombie",
+   "c": "Le Pérou",
+   "d": "L'Argentine"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "geographie-moyen-12",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quelle est la monnaie de la Tunisie ?",
+  "options": {
+   "a": "Le dirham",
+   "b": "Le dinar",
+   "c": "Le riyal",
+   "d": "Le franc CFA"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-moyen-13",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quel canal relie la mer Méditerranée à la mer Rouge ?",
+  "options": {
+   "a": "Le canal de Panama",
+   "b": "Le canal de Kiel",
+   "c": "Le canal de Corinthe",
+   "d": "Le canal de Suez"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-moyen-14",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Dans quel pays se trouve le Machu Picchu ?",
+  "options": {
+   "a": "Au Pérou",
+   "b": "En Bolivie",
+   "c": "En Équateur",
+   "d": "Au Mexique"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "geographie-moyen-15",
+  "category": "geographie",
+  "difficulty": "moyen",
+  "text": "Quelle est la capitale de la Suisse ?",
+  "options": {
+   "a": "Berne",
+   "b": "Genève",
+   "c": "Zurich",
+   "d": "Bâle"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "geographie-difficile-01",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quel est le point le plus bas émergé de la surface terrestre ?",
+  "options": {
+   "a": "Les rives de la mer Morte",
+   "b": "La dépression de Qattara",
+   "c": "Le lac Assal",
+   "d": "La vallée de la Mort"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "geographie-difficile-02",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quelle est la capitale administrative de l'Afrique du Sud ?",
+  "options": {
+   "a": "Durban",
+   "b": "Le Cap",
+   "c": "Johannesbourg",
+   "d": "Pretoria"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-difficile-03",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quel pays est enclavé dans le territoire de l'Afrique du Sud ?",
+  "options": {
+   "a": "Le Mozambique",
+   "b": "Le Botswana",
+   "c": "Le Zimbabwe",
+   "d": "Le Lesotho"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-difficile-04",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quel fleuve se jette dans la mer d'Aral ?",
+  "options": {
+   "a": "La Volga",
+   "b": "L'Amou-Daria",
+   "c": "L'Oural",
+   "d": "L'Ienisseï"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-difficile-05",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quelle est la plus grande ville d'Afrique par sa population ?",
+  "options": {
+   "a": "Le Caire",
+   "b": "Lagos",
+   "c": "Kinshasa",
+   "d": "Nairobi"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-difficile-06",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quel pays possède la plus longue ligne de côte du monde ?",
+  "options": {
+   "a": "L'Indonésie",
+   "b": "Le Canada",
+   "c": "L'Australie",
+   "d": "La Russie"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-difficile-07",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quelle île est la plus grande de la Méditerranée ?",
+  "options": {
+   "a": "La Corse",
+   "b": "La Sicile",
+   "c": "La Sardaigne",
+   "d": "Chypre"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-difficile-08",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quelle est la capitale de la Mongolie ?",
+  "options": {
+   "a": "Oulan-Bator",
+   "b": "Bichkek",
+   "c": "Douchanbé",
+   "d": "Astana"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "geographie-difficile-09",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quel gouvernorat tunisien abrite la ville de Bizerte ?",
+  "options": {
+   "a": "Le gouvernorat de l'Ariana",
+   "b": "Le gouvernorat de Nabeul",
+   "c": "Le gouvernorat de Bizerte",
+   "d": "Le gouvernorat de Béja"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "geographie-difficile-10",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quel est le plus profond lac du monde ?",
+  "options": {
+   "a": "Le lac Tanganyika",
+   "b": "La mer Caspienne",
+   "c": "Le lac Supérieur",
+   "d": "Le lac Baïkal"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "geographie-difficile-11",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quel pays d'Amérique centrale n'a pas d'armée depuis 1948 ?",
+  "options": {
+   "a": "Le Belize",
+   "b": "Le Costa Rica",
+   "c": "Le Panama",
+   "d": "Le Honduras"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "geographie-difficile-12",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quelle ville est située exactement sur deux continents ?",
+  "options": {
+   "a": "Suez",
+   "b": "Bakou",
+   "c": "Istanbul",
+   "d": "Gibraltar"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "geographie-difficile-13",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quel est le nom du plus grand plateau continental glacé du monde ?",
+  "options": {
+   "a": "La barrière de Ross",
+   "b": "La calotte du Groenland",
+   "c": "Le glacier Lambert",
+   "d": "Le glacier Vatnajökull"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "geographie-difficile-14",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quel pays africain fut le seul à ne jamais être colonisé durablement ?",
+  "options": {
+   "a": "L'Éthiopie",
+   "b": "Le Liberia",
+   "c": "Le Soudan",
+   "d": "Le Ghana"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "geographie-difficile-15",
+  "category": "geographie",
+  "difficulty": "difficile",
+  "text": "Quel méridien sert de référence pour les fuseaux horaires ?",
+  "options": {
+   "a": "Le méridien de Greenwich",
+   "b": "Le méridien de Paris",
+   "c": "Le méridien de Rome",
+   "d": "Le méridien de Washington"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-facile-01",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "En quelle année a eu lieu la Révolution française ?",
+  "options": {
+   "a": "1715",
+   "b": "1789",
+   "c": "1848",
+   "d": "1830"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "histoire-facile-02",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Qui était le premier empereur des Français ?",
+  "options": {
+   "a": "Louis XVI",
+   "b": "Charlemagne",
+   "c": "Louis XIV",
+   "d": "Napoléon Bonaparte"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-facile-03",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "En quelle année la Seconde Guerre mondiale s'est-elle terminée ?",
+  "options": {
+   "a": "1939",
+   "b": "1945",
+   "c": "1950",
+   "d": "1918"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "histoire-facile-04",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Quelle civilisation a construit les pyramides de Gizeh ?",
+  "options": {
+   "a": "Les Romains",
+   "b": "Les Mayas",
+   "c": "Les Grecs",
+   "d": "Les Égyptiens"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-facile-05",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Qui a découvert l'Amérique en 1492 ?",
+  "options": {
+   "a": "Christophe Colomb",
+   "b": "Vasco de Gama",
+   "c": "Marco Polo",
+   "d": "Magellan"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-facile-06",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Quel mur séparait Berlin en deux de 1961 à 1989 ?",
+  "options": {
+   "a": "Le mur de Berlin",
+   "b": "Le mur des Lamentations",
+   "c": "La grande muraille",
+   "d": "Le mur d'Hadrien"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-facile-07",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Quelle ville antique a été ensevelie par le Vésuve en 79 après J.-C. ?",
+  "options": {
+   "a": "Pompéi",
+   "b": "Carthage",
+   "c": "Alexandrie",
+   "d": "Athènes"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-facile-08",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "En quelle année la Tunisie a-t-elle obtenu son indépendance ?",
+  "options": {
+   "a": "1881",
+   "b": "1945",
+   "c": "1962",
+   "d": "1956"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-facile-09",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Quel roi de France était surnommé le Roi-Soleil ?",
+  "options": {
+   "a": "François Ier",
+   "b": "Louis XVI",
+   "c": "Henri IV",
+   "d": "Louis XIV"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-facile-10",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Quelle guerre a opposé le Nord et le Sud des États-Unis ?",
+  "options": {
+   "a": "La guerre de Corée",
+   "b": "La guerre de Sécession",
+   "c": "La guerre d'indépendance",
+   "d": "La guerre du Vietnam"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "histoire-facile-11",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Quel peuple antique a bâti Carthage ?",
+  "options": {
+   "a": "Les Romains",
+   "b": "Les Berbères",
+   "c": "Les Phéniciens",
+   "d": "Les Vandales"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "histoire-facile-12",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "En quelle année le premier homme a-t-il marché sur la Lune ?",
+  "options": {
+   "a": "1972",
+   "b": "1957",
+   "c": "1961",
+   "d": "1969"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-facile-13",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Quel conflit a commencé en 1914 ?",
+  "options": {
+   "a": "La Seconde Guerre mondiale",
+   "b": "La Première Guerre mondiale",
+   "c": "La guerre froide",
+   "d": "La guerre de Crimée"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "histoire-facile-14",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Qui a écrit la Déclaration d'indépendance des États-Unis ?",
+  "options": {
+   "a": "George Washington",
+   "b": "Benjamin Franklin",
+   "c": "Thomas Jefferson",
+   "d": "Abraham Lincoln"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "histoire-facile-15",
+  "category": "histoire",
+  "difficulty": "facile",
+  "text": "Quel empire avait Rome pour capitale ?",
+  "options": {
+   "a": "L'Empire perse",
+   "b": "L'Empire ottoman",
+   "c": "L'Empire byzantin",
+   "d": "L'Empire romain"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-moyen-01",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Qui était le premier président de la République tunisienne ?",
+  "options": {
+   "a": "Farhat Hached",
+   "b": "Zine el-Abidine Ben Ali",
+   "c": "Moncef Bey",
+   "d": "Habib Bourguiba"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-moyen-02",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "En quelle année la Première Guerre mondiale s'est-elle achevée ?",
+  "options": {
+   "a": "1918",
+   "b": "1920",
+   "c": "1919",
+   "d": "1916"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-moyen-03",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Quel général carthaginois a traversé les Alpes avec des éléphants ?",
+  "options": {
+   "a": "Scipion",
+   "b": "Massinissa",
+   "c": "Hannibal",
+   "d": "Jugurtha"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "histoire-moyen-04",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Quelle reine d'Égypte fut la dernière souveraine de la dynastie des Ptolémées ?",
+  "options": {
+   "a": "Hatchepsout",
+   "b": "Néfertiti",
+   "c": "Néfertari",
+   "d": "Cléopâtre VII"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-moyen-05",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Quel traité a mis fin à la Première Guerre mondiale en 1919 ?",
+  "options": {
+   "a": "Le traité de Versailles",
+   "b": "Le traité de Westphalie",
+   "c": "Le traité de Vienne",
+   "d": "Le traité d'Utrecht"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-moyen-06",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Quelle dynastie a régné sur la Chine de 1368 à 1644 ?",
+  "options": {
+   "a": "Les Tang",
+   "b": "Les Ming",
+   "c": "Les Han",
+   "d": "Les Qing"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "histoire-moyen-07",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Qui a dirigé l'URSS pendant la Seconde Guerre mondiale ?",
+  "options": {
+   "a": "Staline",
+   "b": "Khrouchtchev",
+   "c": "Brejnev",
+   "d": "Lénine"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-moyen-08",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Quelle bataille de 1815 marque la défaite définitive de Napoléon ?",
+  "options": {
+   "a": "Leipzig",
+   "b": "Austerlitz",
+   "c": "Waterloo",
+   "d": "Iéna"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "histoire-moyen-09",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Quel événement marque le début de la guerre froide selon les historiens ?",
+  "options": {
+   "a": "La fin de la Seconde Guerre mondiale et la rivalité USA-URSS",
+   "b": "La crise de Cuba",
+   "c": "La guerre de Corée",
+   "d": "La chute du mur de Berlin"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-moyen-10",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Quel roi anglais a rompu avec Rome pour fonder l'Église anglicane ?",
+  "options": {
+   "a": "Richard Cœur de Lion",
+   "b": "Henri VIII",
+   "c": "Jacques Ier",
+   "d": "Édouard Ier"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "histoire-moyen-11",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Quelle ville fut la capitale de l'Empire byzantin ?",
+  "options": {
+   "a": "Constantinople",
+   "b": "Alexandrie",
+   "c": "Antioche",
+   "d": "Rome"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-moyen-12",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "En quelle année le mur de Berlin est-il tombé ?",
+  "options": {
+   "a": "1985",
+   "b": "1989",
+   "c": "1987",
+   "d": "1991"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "histoire-moyen-13",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Quel explorateur a réalisé le premier tour du monde maritime ?",
+  "options": {
+   "a": "James Cook",
+   "b": "L'expédition de Magellan",
+   "c": "Vasco de Gama",
+   "d": "Francis Drake"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "histoire-moyen-14",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Quelle période historique suit l'Antiquité en Europe ?",
+  "options": {
+   "a": "Le Moyen Âge",
+   "b": "Les Temps modernes",
+   "c": "La préhistoire",
+   "d": "La Renaissance"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-moyen-15",
+  "category": "histoire",
+  "difficulty": "moyen",
+  "text": "Qui fut le premier président des États-Unis ?",
+  "options": {
+   "a": "John Adams",
+   "b": "Thomas Jefferson",
+   "c": "Abraham Lincoln",
+   "d": "George Washington"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-difficile-01",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "En quelle année la bataille de Zama a-t-elle eu lieu ?",
+  "options": {
+   "a": "218 avant J.-C.",
+   "b": "264 avant J.-C.",
+   "c": "202 avant J.-C.",
+   "d": "146 avant J.-C."
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "histoire-difficile-02",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Quel empereur romain a officialisé la tolérance du christianisme en 313 ?",
+  "options": {
+   "a": "Constantin",
+   "b": "Théodose",
+   "c": "Dioclétien",
+   "d": "Auguste"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-difficile-03",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Quel syndicaliste tunisien a été assassiné en 1952 ?",
+  "options": {
+   "a": "Tahar Haddad",
+   "b": "Salah Ben Youssef",
+   "c": "Farhat Hached",
+   "d": "Ali Belhouane"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "histoire-difficile-04",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Quelle dynastie a fondé la ville de Kairouan en 670 ?",
+  "options": {
+   "a": "Les Omeyyades",
+   "b": "Les Aghlabides",
+   "c": "Les Hafsides",
+   "d": "Les Fatimides"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-difficile-05",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Quel traité de 1648 met fin à la guerre de Trente Ans ?",
+  "options": {
+   "a": "Les traités de Westphalie",
+   "b": "Le traité des Pyrénées",
+   "c": "Le traité de Ryswick",
+   "d": "Le traité de Nimègue"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-difficile-06",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Qui a rédigé Le Prince, traité politique publié en 1532 ?",
+  "options": {
+   "a": "Jean Bodin",
+   "b": "Érasme",
+   "c": "Thomas More",
+   "d": "Nicolas Machiavel"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-difficile-07",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "En quelle année le protectorat français sur la Tunisie a-t-il été instauré ?",
+  "options": {
+   "a": "1912",
+   "b": "1900",
+   "c": "1830",
+   "d": "1881"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-difficile-08",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Quelle civilisation précolombienne a bâti la cité de Tenochtitlán ?",
+  "options": {
+   "a": "Les Incas",
+   "b": "Les Mayas",
+   "c": "Les Aztèques",
+   "d": "Les Olmèques"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "histoire-difficile-09",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Quel savant arabe du Moyen Âge est considéré comme un père de la sociologie ?",
+  "options": {
+   "a": "Ibn Khaldoun",
+   "b": "Avicenne",
+   "c": "Al-Khwarizmi",
+   "d": "Averroès"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-difficile-10",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Quelle révolution industrielle a débuté en Angleterre à la fin du XVIIIe siècle ?",
+  "options": {
+   "a": "La deuxième révolution industrielle",
+   "b": "La révolution agricole",
+   "c": "La première révolution industrielle",
+   "d": "La révolution numérique"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "histoire-difficile-11",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Quel empire a été dissous après la Première Guerre mondiale en 1922 ?",
+  "options": {
+   "a": "L'Empire allemand",
+   "b": "L'Empire russe",
+   "c": "L'Empire ottoman",
+   "d": "L'Empire austro-hongrois"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "histoire-difficile-12",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Quelle bataille navale de 1571 oppose la Sainte Ligue à l'Empire ottoman ?",
+  "options": {
+   "a": "Salamine",
+   "b": "Trafalgar",
+   "c": "Actium",
+   "d": "Lépante"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "histoire-difficile-13",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Qui était le chef de la résistance numide face à Rome entre 112 et 105 avant J.-C. ?",
+  "options": {
+   "a": "Jugurtha",
+   "b": "Massinissa",
+   "c": "Syphax",
+   "d": "Juba Ier"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "histoire-difficile-14",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "Quel texte anglais de 1215 limite le pouvoir du roi ?",
+  "options": {
+   "a": "L'Habeas Corpus",
+   "b": "La Magna Carta",
+   "c": "Le Bill of Rights",
+   "d": "L'Acte d'Union"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "histoire-difficile-15",
+  "category": "histoire",
+  "difficulty": "difficile",
+  "text": "En quelle année la Société des Nations a-t-elle été créée ?",
+  "options": {
+   "a": "1920",
+   "b": "1914",
+   "c": "1935",
+   "d": "1945"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-facile-01",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Combien de joueurs compte une équipe de football sur le terrain ?",
+  "options": {
+   "a": "11",
+   "b": "12",
+   "c": "9",
+   "d": "10"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-facile-02",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Tous les combien d'années les Jeux olympiques d'été ont-ils lieu ?",
+  "options": {
+   "a": "5 ans",
+   "b": "3 ans",
+   "c": "4 ans",
+   "d": "2 ans"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-facile-03",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Dans quel sport marque-t-on un « panier » ?",
+  "options": {
+   "a": "Le rugby",
+   "b": "Le handball",
+   "c": "Le basket-ball",
+   "d": "Le volley-ball"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-facile-04",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Quel sport se pratique à Roland-Garros ?",
+  "options": {
+   "a": "L'athlétisme",
+   "b": "Le cyclisme",
+   "c": "Le tennis",
+   "d": "Le golf"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-facile-05",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Combien de joueurs compte une équipe de basket-ball sur le terrain ?",
+  "options": {
+   "a": "6",
+   "b": "4",
+   "c": "7",
+   "d": "5"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-facile-06",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Quelle couleur de carton signifie l'exclusion au football ?",
+  "options": {
+   "a": "Le rouge",
+   "b": "Le vert",
+   "c": "Le jaune",
+   "d": "Le bleu"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-facile-07",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Dans quel pays le sumo est-il le sport traditionnel ?",
+  "options": {
+   "a": "En Corée",
+   "b": "En Mongolie",
+   "c": "En Chine",
+   "d": "Au Japon"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-facile-08",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Quelle compétition cycliste traverse la France chaque été ?",
+  "options": {
+   "a": "Paris-Roubaix",
+   "b": "La Vuelta",
+   "c": "Le Tour de France",
+   "d": "Le Giro"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-facile-09",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Combien d'anneaux compte le symbole olympique ?",
+  "options": {
+   "a": "5",
+   "b": "4",
+   "c": "6",
+   "d": "7"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-facile-10",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Quel sport utilise un volant plutôt qu'une balle ?",
+  "options": {
+   "a": "Le badminton",
+   "b": "Le tennis de table",
+   "c": "Le padel",
+   "d": "Le squash"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-facile-11",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Quelle distance parcourt-on lors d'un marathon ?",
+  "options": {
+   "a": "42,195 km",
+   "b": "30 km",
+   "c": "50 km",
+   "d": "21 km"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-facile-12",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Dans quel sport trouve-t-on un gardien de but, un ailier et un pivot ?",
+  "options": {
+   "a": "Le volley-ball",
+   "b": "Le water-polo",
+   "c": "Le hockey",
+   "d": "Le handball"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-facile-13",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Quel sport se joue avec une raquette et une table ?",
+  "options": {
+   "a": "Le tennis",
+   "b": "Le badminton",
+   "c": "Le squash",
+   "d": "Le tennis de table"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-facile-14",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Combien de temps dure un match de football réglementaire ?",
+  "options": {
+   "a": "100 minutes",
+   "b": "80 minutes",
+   "c": "60 minutes",
+   "d": "90 minutes"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-facile-15",
+  "category": "sport",
+  "difficulty": "facile",
+  "text": "Quel sport consiste à nager, pédaler puis courir ?",
+  "options": {
+   "a": "Le pentathlon",
+   "b": "Le décathlon",
+   "c": "Le triathlon",
+   "d": "Le biathlon"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-moyen-01",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Quel pays a remporté la Coupe du monde de football 2018 ?",
+  "options": {
+   "a": "La Croatie",
+   "b": "La France",
+   "c": "Le Brésil",
+   "d": "L'Allemagne"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sport-moyen-02",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Dans quelle ville se sont déroulés les Jeux olympiques d'été de 2021 ?",
+  "options": {
+   "a": "Rio de Janeiro",
+   "b": "Pékin",
+   "c": "Tokyo",
+   "d": "Londres"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-moyen-03",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Combien de points vaut un essai au rugby à XV ?",
+  "options": {
+   "a": "3",
+   "b": "7",
+   "c": "5",
+   "d": "4"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-moyen-04",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Quel joueur est surnommé « La Pulga » ?",
+  "options": {
+   "a": "Cristiano Ronaldo",
+   "b": "Neymar",
+   "c": "Kylian Mbappé",
+   "d": "Lionel Messi"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-moyen-05",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Quel est le nom du tournoi de tennis joué à Londres sur gazon ?",
+  "options": {
+   "a": "Wimbledon",
+   "b": "L'Open d'Australie",
+   "c": "Roland-Garros",
+   "d": "L'US Open"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-moyen-06",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Combien de sets faut-il gagner pour remporter un match masculin en Grand Chelem ?",
+  "options": {
+   "a": "3",
+   "b": "4",
+   "c": "2",
+   "d": "5"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-moyen-07",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Quel pays a organisé la Coupe du monde de football 2022 ?",
+  "options": {
+   "a": "Les Émirats arabes unis",
+   "b": "Le Qatar",
+   "c": "L'Arabie saoudite",
+   "d": "La Russie"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sport-moyen-08",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Quelle sélection nationale est surnommée « Les Aigles de Carthage » ?",
+  "options": {
+   "a": "L'Égypte",
+   "b": "L'Algérie",
+   "c": "Le Maroc",
+   "d": "La Tunisie"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-moyen-09",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Quel sport pratique Michael Phelps ?",
+  "options": {
+   "a": "Le cyclisme",
+   "b": "La gymnastique",
+   "c": "L'athlétisme",
+   "d": "La natation"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-moyen-10",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Dans quel sport décerne-t-on le maillot jaune ?",
+  "options": {
+   "a": "L'aviron",
+   "b": "Le ski",
+   "c": "Le cyclisme sur route",
+   "d": "Le marathon"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-moyen-11",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Combien de joueurs compte une équipe de volley-ball sur le terrain ?",
+  "options": {
+   "a": "8",
+   "b": "7",
+   "c": "5",
+   "d": "6"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-moyen-12",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Quelle écurie de Formule 1 est associée à la couleur rouge ?",
+  "options": {
+   "a": "Mercedes",
+   "b": "Red Bull",
+   "c": "McLaren",
+   "d": "Ferrari"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-moyen-13",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Quel nageur tunisien a remporté l'or olympique du 400 m nage libre en 2020 ?",
+  "options": {
+   "a": "Oussama Mellouli",
+   "b": "Ahmed Hafnaoui",
+   "c": "Ous Mellouli Jr",
+   "d": "Marwen Trabelsi"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sport-moyen-14",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Combien de trous compte un parcours de golf standard ?",
+  "options": {
+   "a": "18",
+   "b": "9",
+   "c": "12",
+   "d": "24"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-moyen-15",
+  "category": "sport",
+  "difficulty": "moyen",
+  "text": "Quel pays a remporté le plus de Coupes du monde de football ?",
+  "options": {
+   "a": "L'Argentine",
+   "b": "L'Allemagne",
+   "c": "Le Brésil",
+   "d": "L'Italie"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-difficile-01",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "En quelle année les premiers Jeux olympiques modernes ont-ils eu lieu ?",
+  "options": {
+   "a": "1900",
+   "b": "1896",
+   "c": "1924",
+   "d": "1912"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sport-difficile-02",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Qui détient le record du monde du 100 mètres ?",
+  "options": {
+   "a": "Carl Lewis",
+   "b": "Yohan Blake",
+   "c": "Usain Bolt",
+   "d": "Tyson Gay"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-difficile-03",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Quel club a remporté le plus de Ligues des champions de l'UEFA ?",
+  "options": {
+   "a": "Liverpool",
+   "b": "Le Real Madrid",
+   "c": "Le Bayern Munich",
+   "d": "L'AC Milan"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sport-difficile-04",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Quel joueur de tennis a remporté le plus de titres du Grand Chelem chez les hommes ?",
+  "options": {
+   "a": "Rafael Nadal",
+   "b": "Pete Sampras",
+   "c": "Novak Djokovic",
+   "d": "Roger Federer"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-difficile-05",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Quelle est la longueur réglementaire d'un bassin olympique de natation ?",
+  "options": {
+   "a": "100 mètres",
+   "b": "50 mètres",
+   "c": "25 mètres",
+   "d": "33 mètres"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sport-difficile-06",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Quel pays a remporté la première Coupe du monde de football en 1930 ?",
+  "options": {
+   "a": "L'Argentine",
+   "b": "L'Italie",
+   "c": "L'Uruguay",
+   "d": "Le Brésil"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "sport-difficile-07",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Combien de disciplines compte le décathlon ?",
+  "options": {
+   "a": "10",
+   "b": "12",
+   "c": "7",
+   "d": "8"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-difficile-08",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Quel club tunisien a remporté la Ligue des champions de la CAF en 2011 ?",
+  "options": {
+   "a": "L'Étoile du Sahel",
+   "b": "L'Espérance de Tunis",
+   "c": "Le Club africain",
+   "d": "Le CS Sfaxien"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sport-difficile-09",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Quel est le nom du trophée remis au vainqueur de la NBA ?",
+  "options": {
+   "a": "Le trophée Larry O'Brien",
+   "b": "Le trophée Naismith",
+   "c": "Le trophée Vince Lombardi",
+   "d": "La coupe Stanley"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-difficile-10",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Dans quelle discipline Teddy Riner est-il multiple champion du monde ?",
+  "options": {
+   "a": "La lutte",
+   "b": "Le karaté",
+   "c": "La boxe",
+   "d": "Le judo"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-difficile-11",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Quel pilote détient le record du nombre de titres de champion du monde de Formule 1 partagé avec Michael Schumacher ?",
+  "options": {
+   "a": "Alain Prost",
+   "b": "Lewis Hamilton",
+   "c": "Sebastian Vettel",
+   "d": "Ayrton Senna"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "sport-difficile-12",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Quelle ville accueillera les Jeux olympiques d'été de 2028 ?",
+  "options": {
+   "a": "Paris",
+   "b": "Rome",
+   "c": "Brisbane",
+   "d": "Los Angeles"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-difficile-13",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Combien de points vaut un panier marqué derrière la ligne à trois points ?",
+  "options": {
+   "a": "4",
+   "b": "1",
+   "c": "2",
+   "d": "3"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "sport-difficile-14",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Quel est le nom de la plus ancienne course cycliste classique encore disputée ?",
+  "options": {
+   "a": "Liège-Bastogne-Liège",
+   "b": "Le Tour des Flandres",
+   "c": "Paris-Roubaix",
+   "d": "Milan-San Remo"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "sport-difficile-15",
+  "category": "sport",
+  "difficulty": "difficile",
+  "text": "Quelle joueuse tunisienne a atteint la finale de Wimbledon en 2022 ?",
+  "options": {
+   "a": "Chiraz Bechri",
+   "b": "Ines Ibbou",
+   "c": "Ons Jabeur",
+   "d": "Selima Sfar"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-facile-01",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Qui joue le rôle de Jack dans le film Titanic ?",
+  "options": {
+   "a": "Leonardo DiCaprio",
+   "b": "Tom Cruise",
+   "c": "Brad Pitt",
+   "d": "Matt Damon"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-facile-02",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Dans quel film trouve-t-on le personnage de Dark Vador ?",
+  "options": {
+   "a": "Star Wars",
+   "b": "Star Trek",
+   "c": "Dune",
+   "d": "Matrix"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-facile-03",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quel studio a produit Le Roi Lion ?",
+  "options": {
+   "a": "Pixar",
+   "b": "DreamWorks",
+   "c": "Disney",
+   "d": "Universal"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-facile-04",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quelle couleur de pilule Neo choisit-il dans Matrix ?",
+  "options": {
+   "a": "La rouge",
+   "b": "La verte",
+   "c": "La bleue",
+   "d": "La jaune"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-facile-05",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quel animal est Simba dans Le Roi Lion ?",
+  "options": {
+   "a": "Un lion",
+   "b": "Un léopard",
+   "c": "Un guépard",
+   "d": "Un tigre"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-facile-06",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quel film met en scène un archéologue appelé Indiana Jones ?",
+  "options": {
+   "a": "Jurassic Park",
+   "b": "Tomb Raider",
+   "c": "Les Aventuriers de l'arche perdue",
+   "d": "La Momie"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-facile-07",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quel est le prénom du sorcier à lunettes créé par J. K. Rowling ?",
+  "options": {
+   "a": "Harry",
+   "b": "Drago",
+   "c": "Neville",
+   "d": "Ron"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-facile-08",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quelle récompense est remise lors du festival de Cannes ?",
+  "options": {
+   "a": "L'Ours d'or",
+   "b": "Le Lion d'or",
+   "c": "La Palme d'or",
+   "d": "L'Oscar"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-facile-09",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Dans quel film d'animation trouve-t-on un poisson-clown nommé Nemo ?",
+  "options": {
+   "a": "Le Monde de Nemo",
+   "b": "Shrek",
+   "c": "Madagascar",
+   "d": "Les Indestructibles"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-facile-10",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quel super-héros est aussi appelé « l'homme d'acier » ?",
+  "options": {
+   "a": "Iron Man",
+   "b": "Superman",
+   "c": "Thor",
+   "d": "Batman"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "cinema-facile-11",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quel acteur incarne Jack Sparrow dans Pirates des Caraïbes ?",
+  "options": {
+   "a": "Russell Crowe",
+   "b": "Orlando Bloom",
+   "c": "Nicolas Cage",
+   "d": "Johnny Depp"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-facile-12",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quelle saga se déroule dans la Terre du Milieu ?",
+  "options": {
+   "a": "Harry Potter",
+   "b": "Le Seigneur des anneaux",
+   "c": "Narnia",
+   "d": "Game of Thrones"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "cinema-facile-13",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quel film met en scène des dinosaures ramenés à la vie dans un parc ?",
+  "options": {
+   "a": "King Kong",
+   "b": "Godzilla",
+   "c": "Jurassic Park",
+   "d": "Avatar"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-facile-14",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quel personnage de dessin animé est une souris créée par Walt Disney ?",
+  "options": {
+   "a": "Dingo",
+   "b": "Donald",
+   "c": "Pluto",
+   "d": "Mickey"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-facile-15",
+  "category": "cinema",
+  "difficulty": "facile",
+  "text": "Quelle planète bleue est le décor du film Avatar ?",
+  "options": {
+   "a": "Arrakis",
+   "b": "Tatooine",
+   "c": "Krypton",
+   "d": "Pandora"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-moyen-01",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Qui a réalisé le film Inception ?",
+  "options": {
+   "a": "Christopher Nolan",
+   "b": "James Cameron",
+   "c": "Ridley Scott",
+   "d": "Steven Spielberg"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-moyen-02",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quel film a remporté l'Oscar du meilleur film en 2020 ?",
+  "options": {
+   "a": "1917",
+   "b": "Joker",
+   "c": "Parasite",
+   "d": "Green Book"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-moyen-03",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Qui a réalisé Pulp Fiction ?",
+  "options": {
+   "a": "David Fincher",
+   "b": "Martin Scorsese",
+   "c": "Quentin Tarantino",
+   "d": "Coen frères"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-moyen-04",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quel acteur incarne Tony Stark dans l'univers Marvel ?",
+  "options": {
+   "a": "Robert Downey Jr.",
+   "b": "Chris Hemsworth",
+   "c": "Chris Evans",
+   "d": "Mark Ruffalo"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-moyen-05",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quel film français a connu un immense succès en 2011 avec Omar Sy ?",
+  "options": {
+   "a": "Bienvenue chez les Ch'tis",
+   "b": "Le Fabuleux Destin d'Amélie Poulain",
+   "c": "La Haine",
+   "d": "Intouchables"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-moyen-06",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quel studio japonais a produit Le Voyage de Chihiro ?",
+  "options": {
+   "a": "Kyoto Animation",
+   "b": "Toei Animation",
+   "c": "Madhouse",
+   "d": "Le studio Ghibli"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-moyen-07",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Dans quel film entend-on la réplique « Que la Force soit avec toi » ?",
+  "options": {
+   "a": "Star Wars",
+   "b": "Interstellar",
+   "c": "Blade Runner",
+   "d": "Alien"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-moyen-08",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Qui a réalisé Le Parrain ?",
+  "options": {
+   "a": "Sidney Lumet",
+   "b": "Brian De Palma",
+   "c": "Sergio Leone",
+   "d": "Francis Ford Coppola"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-moyen-09",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quelle actrice joue Hermione Granger dans Harry Potter ?",
+  "options": {
+   "a": "Natalie Portman",
+   "b": "Emma Watson",
+   "c": "Emma Stone",
+   "d": "Keira Knightley"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "cinema-moyen-10",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quel film de 2009 détient longtemps le record de recettes mondiales ?",
+  "options": {
+   "a": "Star Wars : Le Réveil de la Force",
+   "b": "Avengers: Endgame",
+   "c": "Avatar",
+   "d": "Titanic"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-moyen-11",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quel réalisateur est célèbre pour ses apparitions furtives dans ses propres films ?",
+  "options": {
+   "a": "Orson Welles",
+   "b": "Billy Wilder",
+   "c": "Alfred Hitchcock",
+   "d": "John Ford"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-moyen-12",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quel film raconte l'évasion d'Andy Dufresne d'une prison américaine ?",
+  "options": {
+   "a": "Papillon",
+   "b": "Prison Break",
+   "c": "La Ligne verte",
+   "d": "Les Évadés"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-moyen-13",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quel est le premier long métrage d'animation entièrement en images de synthèse ?",
+  "options": {
+   "a": "Toy Story",
+   "b": "Le Roi Lion",
+   "c": "Shrek",
+   "d": "Fourmiz"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-moyen-14",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quelle ville américaine accueille la cérémonie des Oscars ?",
+  "options": {
+   "a": "San Francisco",
+   "b": "Los Angeles",
+   "c": "New York",
+   "d": "Chicago"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "cinema-moyen-15",
+  "category": "cinema",
+  "difficulty": "moyen",
+  "text": "Quel compositeur a signé les musiques de Star Wars et Jurassic Park ?",
+  "options": {
+   "a": "Hans Zimmer",
+   "b": "John Williams",
+   "c": "Ennio Morricone",
+   "d": "Howard Shore"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "cinema-difficile-01",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel film a remporté la Palme d'or à Cannes en 2019 ?",
+  "options": {
+   "a": "Titane",
+   "b": "The Square",
+   "c": "Parasite",
+   "d": "Une affaire de famille"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-difficile-02",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Qui a réalisé le film muet Le Cuirassé Potemkine ?",
+  "options": {
+   "a": "F. W. Murnau",
+   "b": "Sergueï Eisenstein",
+   "c": "Dziga Vertov",
+   "d": "Fritz Lang"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "cinema-difficile-03",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel film de 1927 est considéré comme le premier long métrage parlant ?",
+  "options": {
+   "a": "Le Chanteur de jazz",
+   "b": "Metropolis",
+   "c": "L'Aurore",
+   "d": "Nosferatu"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-difficile-04",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel réalisateur a signé 2001, l'Odyssée de l'espace ?",
+  "options": {
+   "a": "George Lucas",
+   "b": "Andreï Tarkovski",
+   "c": "Robert Wise",
+   "d": "Stanley Kubrick"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-difficile-05",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel mouvement cinématographique français des années 1960 est associé à Godard et Truffaut ?",
+  "options": {
+   "a": "La Nouvelle Vague",
+   "b": "L'expressionnisme",
+   "c": "Le néoréalisme",
+   "d": "Le Dogme 95"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-difficile-06",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel acteur détient le record de nominations aux Oscars du meilleur acteur ?",
+  "options": {
+   "a": "Spencer Tracy",
+   "b": "Jack Nicholson",
+   "c": "Laurence Olivier",
+   "d": "Marlon Brando"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "cinema-difficile-07",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Dans quel pays se déroule le film Le Labyrinthe de Pan ?",
+  "options": {
+   "a": "Au Mexique",
+   "b": "En Argentine",
+   "c": "Au Portugal",
+   "d": "En Espagne"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-difficile-08",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel film de Kurosawa a inspiré Les Sept Mercenaires ?",
+  "options": {
+   "a": "Les Sept Samouraïs",
+   "b": "Ran",
+   "c": "Yojimbo",
+   "d": "Rashomon"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-difficile-09",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quelle réalisatrice a remporté l'Oscar de la meilleure réalisation en 2021 ?",
+  "options": {
+   "a": "Kathryn Bigelow",
+   "b": "Greta Gerwig",
+   "c": "Sofia Coppola",
+   "d": "Chloé Zhao"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-difficile-10",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel est le nom du festival de cinéma qui décerne l'Ours d'or ?",
+  "options": {
+   "a": "La Mostra de Venise",
+   "b": "Le festival de Toronto",
+   "c": "La Berlinale",
+   "d": "Le festival de Locarno"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-difficile-11",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel film tunisien a remporté la Caméra d'or à Cannes en 1994 ?",
+  "options": {
+   "a": "Les Silences du palais",
+   "b": "Un été à La Goulette",
+   "c": "Bezness",
+   "d": "Halfaouine"
+  },
+  "correct_answer": "a"
+ },
+ {
+  "id": "cinema-difficile-12",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel procédé technique Orson Welles popularise-t-il dans Citizen Kane ?",
+  "options": {
+   "a": "Le travelling compensé",
+   "b": "Le split screen",
+   "c": "La profondeur de champ",
+   "d": "Le found footage"
+  },
+  "correct_answer": "c"
+ },
+ {
+  "id": "cinema-difficile-13",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel acteur a refusé son Oscar en 1973 pour protester contre le traitement des Amérindiens ?",
+  "options": {
+   "a": "Robert Redford",
+   "b": "Marlon Brando",
+   "c": "Paul Newman",
+   "d": "Dustin Hoffman"
+  },
+  "correct_answer": "b"
+ },
+ {
+  "id": "cinema-difficile-14",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel film d'Hitchcock se déroule presque entièrement depuis une fenêtre ?",
+  "options": {
+   "a": "Vertigo",
+   "b": "Les Oiseaux",
+   "c": "Psychose",
+   "d": "Fenêtre sur cour"
+  },
+  "correct_answer": "d"
+ },
+ {
+  "id": "cinema-difficile-15",
+  "category": "cinema",
+  "difficulty": "difficile",
+  "text": "Quel réalisateur italien a signé La Dolce Vita ?",
+  "options": {
+   "a": "Federico Fellini",
+   "b": "Vittorio De Sica",
+   "c": "Luchino Visconti",
+   "d": "Michelangelo Antonioni"
+  },
+  "correct_answer": "a"
+ }
+]

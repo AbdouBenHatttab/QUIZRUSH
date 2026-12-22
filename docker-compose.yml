@@ -1,0 +1,62 @@
+services:
+  redis:
+    image: redis:7.4-alpine
+    container_name: quizrush-redis
+    # Persistance AOF : les profils, questions et classements survivent
+    # a un redemarrage du conteneur.
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - quizrush
+
+  backend:
+    build: ./backend
+    container_name: quizrush-backend
+    environment:
+      # Nom du service Docker, surtout pas localhost
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      AUTO_SEED: "true"
+      CORS_ORIGINS: "http://localhost:5173,http://127.0.0.1:5173"
+    ports:
+      - "8000:8000"
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+    networks:
+      - quizrush
+
+  frontend:
+    build: ./frontend
+    container_name: quizrush-frontend
+    environment:
+      # Cible du proxy Vite (voir frontend/vite.config.js)
+      BACKEND_URL: http://backend:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      backend:
+        condition: service_started
+    networks:
+      - quizrush
+
+volumes:
+  redis-data:
+
+networks:
+  quizrush:
+    driver: bridge

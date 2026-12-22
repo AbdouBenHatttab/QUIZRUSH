@@ -1,0 +1,1 @@
+"""Tests automatises de QuizRush."""
