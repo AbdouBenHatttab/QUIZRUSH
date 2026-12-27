@@ -19,7 +19,7 @@ const STEPS = [
 export default function Home() {
   const navigate = useNavigate()
   const toast = useToast()
-  const { player, ensurePlayer, ready } = usePlayer()
+  const { player, ensurePlayer, updatePlayer, ready } = usePlayer()
 
   const [username, setUsername] = useState('')
   const [avatar, setAvatar] = useState('bolt')
@@ -52,6 +52,39 @@ export default function Home() {
   }, [])
 
   const validName = username.trim().length >= 2
+
+  /**
+   * Choix d'un avatar.
+   * Si le joueur existe deja, on enregistre tout de suite : la barre de
+   * navigation, le salon et le podium doivent montrer le bon avatar sans
+   * attendre que la partie soit creee.
+   */
+  const chooseAvatar = async (id) => {
+    setAvatar(id)
+    if (!player || player.avatar === id) return
+    try {
+      await updatePlayer(validName ? username.trim() : player.username, id)
+    } catch (error) {
+      setAvatar(player.avatar)
+      toast.error(errorMessage(error, "Impossible de changer d'avatar."))
+    }
+  }
+
+  /**
+   * Meme logique pour le pseudo, enregistre quand on quitte le champ.
+   * On renvoie l'avatar du profil enregistre, pas celui de l'etat local :
+   * sinon un etat non synchronise ecraserait l'avatar choisi.
+   */
+  const savePseudo = async () => {
+    const name = username.trim()
+    if (!player || !validName || name === player.username) return
+    try {
+      await updatePlayer(name, player.avatar)
+    } catch (error) {
+      setUsername(player.username)
+      toast.error(errorMessage(error, 'Impossible de changer le pseudo.'))
+    }
+  }
 
   const handleCreate = async () => {
     if (!validName) return toast.warning('Choisissez un pseudo de 2 caractères minimum.')
@@ -116,6 +149,7 @@ export default function Home() {
               value={username}
               maxLength={18}
               onChange={(event) => setUsername(event.target.value)}
+              onBlur={savePseudo}
               onKeyDown={(event) => {
                 if (event.key !== 'Enter') return
                 // Avec un code deja saisi, Entree rejoint la partie
@@ -129,7 +163,7 @@ export default function Home() {
               {AVATARS.map((item) => (
                 <button
                   key={item.id}
-                  onClick={() => setAvatar(item.id)}
+                  onClick={() => chooseAvatar(item.id)}
                   aria-label={`Avatar ${item.label}`}
                   aria-pressed={avatar === item.id}
                   className={`rounded-xl p-0.5 transition-all duration-200 ${
