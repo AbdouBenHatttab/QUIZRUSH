@@ -19,7 +19,6 @@ _games: dict[str, asyncio.Task] = {}
 # Petit delai avant le depart de la premiere question : il compense la
 # latence reseau pour que tous les joueurs voient le meme chronometre.
 QUESTION_LEAD = 0.4
-POLL_INTERVAL = 0.15
 
 
 def is_running(code: str) -> bool:
@@ -129,15 +128,10 @@ async def _play_question(code: str, room: dict, index: int, total: int) -> bool:
         },
     )
 
-    # Attente : fin du temps imparti, ou tous les joueurs presents ont repondu.
-    # On n'attend que les joueurs reellement connectes : si quelqu'un a ferme
-    # son onglet, la partie ne reste pas bloquee jusqu'a la fin du chronometre.
-    while time.time() < deadline:
-        answered = await score_service.answered_players(code, index)
-        waiting_for = manager.connected_players(code) - answered
-        if not waiting_for and answered:
-            break
-        await asyncio.sleep(POLL_INTERVAL)
+    # Chaque joueur peut corriger sa reponse tant que le chronometre tourne.
+    # La question va donc toujours au bout du temps imparti : on n'arrete
+    # plus la question des que tout le monde a repondu.
+    await asyncio.sleep(max(0.0, deadline - time.time()))
 
     await redis.delete(Keys.room_deadline(code))
 
@@ -207,9 +201,10 @@ async def recover_state(code: str, player_id: str) -> dict:
             state["server_time"] = time.time()
             state["duration"] = room["time_per_question"]
             answered = await score_service.answered_players(code, index)
-            state["already_answered"] = player_id in answered
             state["answered_ids"] = sorted(answered)
-            state["answered_count"] = len(answered)
+            # On renvoie au joueur son propre choix (et seulement le sien)
+            # pour que sa carte reste selectionnee apres un rechargement.
+            state["my_answer"] = await score_service.player_choice(code, index, player_id)
 
     if room["status"] == "finished":
         state["results"] = await score_service.get_results(room["game_id"])

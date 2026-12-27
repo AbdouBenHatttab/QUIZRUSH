@@ -105,11 +105,6 @@ async def _submit_answer(code: str, player_id: str, data: dict) -> None:
 
     result = await score_service.submit_answer(code, index, player_id, choice)
 
-    if result == score_service.SUBMIT_DUPLICATE:
-        await manager.send_to(
-            code, player_id, "answer_rejected", {"reason": "Vous avez deja repondu."}
-        )
-        return
     if result in (score_service.SUBMIT_TOO_LATE, score_service.SUBMIT_NO_QUESTION):
         await manager.send_to(
             code, player_id, "answer_rejected", {"reason": "Temps ecoule."}

@@ -98,9 +98,9 @@ export function RoomProvider({ children }) {
           serverTime: state.server_time,
           duration: state.duration,
           answeredIds: state.answered_ids ?? [],
-          // On sait que le joueur a repondu, mais pas quel choix il a fait :
-          // l'interface se contente de verrouiller les cartes.
-          myAnswer: state.already_answered ? 'verrouillee' : null,
+          // Le serveur nous renvoie notre propre choix : la carte reste
+          // selectionnee apres un rechargement, et reste modifiable.
+          myAnswer: state.my_answer ?? null,
           reveal: null,
         })
         goTo('partie')

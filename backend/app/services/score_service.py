@@ -15,11 +15,12 @@ from . import user_service
 # Codes de retour du script Lua d'enregistrement d'une reponse
 SUBMIT_NO_QUESTION = -1
 SUBMIT_TOO_LATE = -2
-SUBMIT_DUPLICATE = -3
 SUBMIT_WRONG_INDEX = -4
 
-# Script atomique : empeche les doubles reponses et les reponses en retard.
-# SADD renvoie 0 si le joueur etait deja dans le SET des repondants.
+# Script atomique : refuse les reponses hors delai ou hors question, mais
+# autorise un joueur a corriger son choix tant que le temps n'est pas ecoule.
+# HSET ecrase l'ancien choix : c'est donc toujours le dernier clic qui compte,
+# horodatage compris, ce qui empeche de cliquer tres vite puis de reflechir.
 SUBMIT_SCRIPT = """
 local roomKey = KEYS[1]
 local deadlineKey = KEYS[2]
@@ -37,8 +38,7 @@ local deadline = redis.call('GET', deadlineKey)
 if not deadline then return -1 end
 if now > tonumber(deadline) then return -2 end
 
-if redis.call('SADD', answeredKey, playerId) == 0 then return -3 end
-
+redis.call('SADD', answeredKey, playerId)
 redis.call('HSET', answersKey, playerId, choice .. ':' .. ARGV[3])
 return redis.call('SCARD', answeredKey)
 """
@@ -72,9 +72,10 @@ async def submit_answer(
     return int(result)
 
 
-async def answered_count(code: str, index: int) -> int:
-    """SCARD sur le SET des joueurs ayant repondu."""
-    return await get_redis().scard(Keys.answered(code, index))
+async def player_choice(code: str, index: int, player_id: str) -> str | None:
+    """Lettre choisie par un joueur pour la question en cours, ou None."""
+    raw = await get_redis().hget(Keys.answers(code, index), player_id)
+    return raw.split(":")[0] if raw else None
 
 
 async def answered_players(code: str, index: int) -> set[str]:

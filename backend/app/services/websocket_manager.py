@@ -51,9 +51,6 @@ class WebSocketManager:
             if not room:
                 self._rooms.pop(code, None)
 
-    def connected_players(self, code: str) -> set[str]:
-        return set(self._rooms.get(code, {}).keys())
-
     def is_connected(self, code: str, player_id: str) -> bool:
         return player_id in self._rooms.get(code, {})
 

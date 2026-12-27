@@ -81,18 +81,18 @@ def test_partie_complete_a_deux_joueurs(client):
 
         question_id = q_hote["question"]["id"]
         bonne = correct_answer_of(question_id)
+        mauvaise_1 = wrong_answer_of(question_id)
+
+        # L'hote se trompe de carte, puis corrige : seul le dernier choix compte
+        ws_hote.send_text(json.dumps(
+            {"action": "submit_answer", "data": {"question_index": 0, "answer": mauvaise_1}}
+        ))
+        assert wait_for(ws_hote, "answer_submitted")["answer"] == mauvaise_1
 
         ws_hote.send_text(json.dumps(
             {"action": "submit_answer", "data": {"question_index": 0, "answer": bonne}}
         ))
-        wait_for(ws_hote, "answer_submitted")
-
-        # Une deuxieme reponse du meme joueur doit etre refusee
-        ws_hote.send_text(json.dumps(
-            {"action": "submit_answer", "data": {"question_index": 0, "answer": bonne}}
-        ))
-        refus = wait_for(ws_hote, "answer_rejected")
-        assert "deja" in refus["reason"].lower()
+        assert wait_for(ws_hote, "answer_submitted")["answer"] == bonne
 
         time.sleep(1.2)  # l'invite repond plus tard : il doit marquer moins
         ws_invite.send_text(json.dumps(
@@ -100,8 +100,11 @@ def test_partie_complete_a_deux_joueurs(client):
         ))
         wait_for(ws_invite, "answer_submitted")
 
-        fin1 = wait_for(ws_hote, "question_ended")
+        fin1 = wait_for(ws_hote, "question_ended", timeout=30)
         assert fin1["correct_answer"] == bonne
+        # La correction a bien remplace le premier clic
+        assert fin1["outcomes"][hote["id"]]["answer"] == bonne
+        assert fin1["outcomes"][hote["id"]]["correct"] is True
         points_hote = fin1["outcomes"][hote["id"]]["points"]
         points_invite = fin1["outcomes"][invite["id"]]["points"]
         assert 100 <= points_invite < points_hote <= 200

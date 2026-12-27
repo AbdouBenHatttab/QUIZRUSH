@@ -19,13 +19,19 @@ export default function Game() {
 
   const { question, deadline, serverTime, duration, myAnswer, answeredIds, reveal } = current
   const revealed = Boolean(reveal)
-  const locked = Boolean(myAnswer) || revealed
+  // Les cartes ne se verrouillent qu'a la revelation : tant que le
+  // chronometre tourne, le joueur peut corriger un clic rate.
+  const locked = revealed
   const questionIndex = question?.index
 
   // Reference stable : les cartes de reponse ne se redessinent pas pour rien
   const handleSelect = useCallback(
-    (letter) => submitAnswer(questionIndex, letter),
-    [submitAnswer, questionIndex],
+    (letter) => {
+      // Recliquer sur le meme choix ne sert a rien : on evite un aller-retour
+      if (letter === myAnswer) return
+      submitAnswer(questionIndex, letter)
+    },
+    [submitAnswer, questionIndex, myAnswer],
   )
 
   // Raccourcis clavier A/B/C/D et 1/2/3/4
@@ -37,11 +43,11 @@ export default function Game() {
       const byLetter = LETTERS.indexOf(key)
       const byNumber = ['1', '2', '3', '4'].indexOf(key)
       const index = byLetter >= 0 ? byLetter : byNumber
-      if (index >= 0) submitAnswer(question.index, LETTERS[index])
+      if (index >= 0) handleSelect(LETTERS[index])
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [question, locked, submitAnswer])
+  }, [question, locked, handleSelect])
 
   if (countdown) return <CountdownOverlay value={countdown.value} label={countdown.label} />
 
@@ -216,7 +222,9 @@ export default function Game() {
                 >
                   <span className="flex items-center gap-2">
                     <Check size={16} className="text-purple-soft" />
-                    <span className="text-[13.5px] text-ink">Réponse enregistrée</span>
+                    <span className="text-[13.5px] text-ink">
+                      Réponse enregistrée · vous pouvez encore la changer
+                    </span>
                   </span>
                   <span className="font-mono text-[12px] text-faint">
                     {answeredIds.length}/{totalPlayers} ont répondu
