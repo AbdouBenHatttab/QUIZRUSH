@@ -1,17 +1,21 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { Check, Minus, TrendingDown, TrendingUp } from 'lucide-react'
-import { useEffect, useRef } from 'react'
+import { Check, Hourglass, TrendingDown, TrendingUp } from 'lucide-react'
+import { memo, useEffect, useRef } from 'react'
+import AnimatedNumber from './AnimatedNumber'
 import Avatar from './Avatar'
 
 const MEDALS = ['#FFD36B', '#CBD5E1', '#D9995B']
 
 /**
  * Classement en direct.
- * Les lignes se reordonnent en douceur grace a l'animation "layout".
+ * Les lignes se reordonnent en douceur grace a l'animation "layout",
+ * et chaque score defile jusqu'a sa nouvelle valeur.
  */
-export default function Leaderboard({ entries, currentPlayerId, answeredIds = [], compact = false }) {
+function Leaderboard({ entries, currentPlayerId, answeredIds = [], showAnswered = false }) {
   const previousRanks = useRef({})
 
+  // On garde les rangs precedents quelques instants pour afficher
+  // la fleche de progression, puis on les oublie.
   useEffect(() => {
     const next = {}
     entries.forEach((entry) => {
@@ -19,7 +23,7 @@ export default function Leaderboard({ entries, currentPlayerId, answeredIds = []
     })
     const timer = setTimeout(() => {
       previousRanks.current = next
-    }, 1200)
+    }, 1500)
     return () => clearTimeout(timer)
   }, [entries])
 
@@ -48,12 +52,12 @@ export default function Leaderboard({ entries, currentPlayerId, answeredIds = []
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0 }}
               transition={{ type: 'spring', stiffness: 420, damping: 36 }}
-              className={`flex items-center gap-3 rounded-xl border px-3 py-2.5 transition-colors ${
+              className={`flex items-center gap-2.5 rounded-xl border px-3 py-2.5 transition-colors ${
                 isMe ? 'border-purple/55 bg-purple/10' : 'border-line/70 bg-card/60'
               }`}
             >
               <span
-                className="w-5 shrink-0 text-center font-mono text-[13px] font-bold"
+                className="w-4 shrink-0 text-center font-mono text-[13px] font-bold"
                 style={{ color: MEDALS[entry.rank - 1] ?? '#64748B' }}
               >
                 {entry.rank}
@@ -68,27 +72,40 @@ export default function Leaderboard({ entries, currentPlayerId, answeredIds = []
                   </span>
                   {isMe && <span className="text-[10px] font-semibold text-purple-soft">VOUS</span>}
                 </span>
-                {!compact && hasAnswered && (
-                  <span className="flex items-center gap-1 text-[11px] text-success">
-                    <Check size={10} strokeWidth={3} /> a répondu
-                  </span>
-                )}
               </span>
+
+              {/* Qui a deja repondu a la question en cours */}
+              {showAnswered &&
+                (hasAnswered ? (
+                  <span
+                    title="A répondu"
+                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-success/20 text-success"
+                  >
+                    <Check size={11} strokeWidth={3} />
+                  </span>
+                ) : (
+                  <span
+                    title="En train de répondre"
+                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/5 text-faint"
+                  >
+                    <Hourglass size={10} className="animate-pulse" />
+                  </span>
+                ))}
 
               {delta !== 0 && (
                 <span
-                  className={`flex items-center text-[11px] ${
+                  className={`flex shrink-0 items-center text-[11px] ${
                     delta > 0 ? 'text-success' : 'text-danger'
                   }`}
                 >
                   {delta > 0 ? <TrendingUp size={12} /> : <TrendingDown size={12} />}
                 </span>
               )}
-              {delta === 0 && !compact && <Minus size={11} className="text-faint/50" />}
 
-              <span className="w-14 shrink-0 text-right font-mono text-sm font-bold tabular-nums text-ink">
-                {entry.score}
-              </span>
+              <AnimatedNumber
+                value={entry.score}
+                className="w-14 shrink-0 text-right font-mono text-sm font-bold text-ink"
+              />
             </motion.li>
           )
         })}
@@ -96,3 +113,5 @@ export default function Leaderboard({ entries, currentPlayerId, answeredIds = []
     </ul>
   )
 }
+
+export default memo(Leaderboard)

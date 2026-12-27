@@ -77,8 +77,9 @@ async def answered_count(code: str, index: int) -> int:
     return await get_redis().scard(Keys.answered(code, index))
 
 
-async def has_answered(code: str, index: int, player_id: str) -> bool:
-    return bool(await get_redis().sismember(Keys.answered(code, index), player_id))
+async def answered_players(code: str, index: int) -> set[str]:
+    """SMEMBERS : identifiants des joueurs ayant deja repondu."""
+    return set(await get_redis().smembers(Keys.answered(code, index)))
 
 
 async def grade_question(
@@ -156,18 +157,6 @@ async def room_leaderboard(code: str) -> list[dict]:
             }
         )
     return leaderboard
-
-
-async def player_rank(code: str, player_id: str) -> int | None:
-    """ZREVRANK : position d'un joueur sans lire tout le classement."""
-    rank = await get_redis().zrevrank(Keys.room_scores(code), player_id)
-    return None if rank is None else rank + 1
-
-
-async def player_score(code: str, player_id: str) -> int:
-    """ZSCORE : score courant d'un joueur."""
-    score = await get_redis().zscore(Keys.room_scores(code), player_id)
-    return int(score or 0)
 
 
 async def global_leaderboard(limit: int = 100) -> list[dict]:

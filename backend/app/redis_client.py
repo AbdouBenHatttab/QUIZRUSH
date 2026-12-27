@@ -94,10 +94,6 @@ class Keys:
         return f"room:{code}:started_at"                # STRING
 
     @staticmethod
-    def room_lock(code: str) -> str:
-        return f"room:{code}:lock"                      # STRING (verrou)
-
-    @staticmethod
     def answered(code: str, index: int) -> str:
         return f"room:{code}:question:{index}:answered"  # SET
 

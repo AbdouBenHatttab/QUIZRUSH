@@ -1,8 +1,10 @@
 import { AnimatePresence } from 'framer-motion'
 import { Check, Copy, Link2, LogOut, Loader2, Play, Users, WifiOff } from 'lucide-react'
-import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Suspense, lazy, useState } from 'react'
 import Button from '../components/Button'
+
+// Arene 3D chargee a part : le salon reste utilisable si la 3D est coupee
+const ArenaScene = lazy(() => import('../components/three/ArenaScene'))
 import PlayerCard, { EmptySlot } from '../components/PlayerCard'
 import { categoryMeta, difficultyMeta } from '../categories'
 import { useRoom } from '../context/RoomContext'
@@ -10,8 +12,7 @@ import { useToast } from '../context/ToastContext'
 import { errorMessage, roomsApi } from '../services/api'
 
 export default function Lobby() {
-  const { code, room, isHost, playerId, connection } = useRoom()
-  const navigate = useNavigate()
+  const { code, room, isHost, playerId, connection, leaveRoom } = useRoom()
   const toast = useToast()
 
   const [copied, setCopied] = useState(null)
@@ -53,15 +54,6 @@ export default function Lobby() {
     }
   }
 
-  const handleLeave = async () => {
-    try {
-      await roomsApi.leave(code)
-    } catch {
-      /* on quitte quand meme l'interface */
-    }
-    navigate('/')
-  }
-
   return (
     <div className="shell pb-20 pt-8">
       {connection !== 'online' && (
@@ -71,7 +63,7 @@ export default function Lobby() {
         </div>
       )}
 
-      <div className="grid gap-6 lg:grid-cols-[360px_minmax(0,1fr)]">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[360px_minmax(0,1fr)]">
         {/* ----- Panneau du salon ----- */}
         <aside className="flex flex-col gap-5">
           <section className="panel panel-topline relative overflow-hidden p-6 text-center">
@@ -115,7 +107,9 @@ export default function Lobby() {
                 title="Copier le lien d'invitation"
                 icon={copied === 'link' ? Check : Link2}
                 onClick={() =>
-                  copy(`${window.location.origin}/r/${code}/salon`, 'link', 'Lien copié.')
+                  // Le lien mene a l'accueil avec le code pre-rempli : un
+                  // nouveau joueur peut d'abord choisir son pseudo.
+                  copy(`${window.location.origin}/?code=${code}`, 'link', 'Lien copié.')
                 }
               >
                 Copier le lien
@@ -161,14 +155,27 @@ export default function Lobby() {
               </div>
             )}
 
-            <Button variant="ghost" icon={LogOut} onClick={handleLeave} className="w-full">
+            <Button variant="ghost" icon={LogOut} onClick={leaveRoom} className="w-full">
               Quitter le salon
             </Button>
           </div>
         </aside>
 
         {/* ----- Liste des joueurs ----- */}
-        <section className="panel p-5 sm:p-6">
+        <section className="panel overflow-hidden">
+          {/* Arene : un seul canvas pour tous les jetons des joueurs */}
+          <div className="relative h-[210px] border-b border-line/70 bg-[radial-gradient(ellipse_at_50%_120%,rgba(139,92,246,0.16),transparent_70%)] sm:h-[240px]">
+            <Suspense fallback={null}>
+              <ArenaScene
+                players={players}
+                maxPlayers={room.max_players}
+                currentPlayerId={playerId}
+                className="absolute inset-0"
+              />
+            </Suspense>
+          </div>
+
+          <div className="p-5 sm:p-6">
           <header className="mb-5 flex items-center justify-between">
             <h2 className="flex items-center gap-2 font-display text-[17px] font-semibold">
               <Users size={16} className="text-purple-soft" />
@@ -179,8 +186,10 @@ export default function Lobby() {
             </span>
           </header>
 
-          <div className="grid gap-2.5 sm:grid-cols-2">
-            <AnimatePresence mode="popLayout">
+          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            {/* Mode par defaut : "popLayout" mesure l'element sortant et
+                entre en conflit avec la grille, pour un gain visuel nul. */}
+            <AnimatePresence initial={false}>
               {players.map((player) => (
                 <PlayerCard
                   key={player.id}
@@ -209,6 +218,7 @@ export default function Lobby() {
               <span className="font-mono font-bold text-purple-soft">{code}</span>.
             </p>
           )}
+          </div>
         </section>
       </div>
     </div>

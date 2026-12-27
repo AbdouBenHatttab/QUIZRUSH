@@ -5,6 +5,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { usePlayer } from '../context/PlayerContext'
 import Avatar from './Avatar'
 import Logo from './Logo'
+import ProfileMenu from './ProfileMenu'
 import SettingsMenu from './SettingsMenu'
 
 const LINKS = [
@@ -54,15 +55,7 @@ export default function Navbar() {
 
         <div className="flex items-center gap-2">
           <SettingsMenu />
-
-          {player && (
-            <div className="hidden items-center gap-2.5 rounded-xl border border-line bg-card/70 py-1.5 pl-1.5 pr-3.5 sm:flex">
-              <Avatar id={player.avatar} size="xs" />
-              <span className="max-w-[120px] truncate text-[13px] font-medium">
-                {player.username}
-              </span>
-            </div>
-          )}
+          <ProfileMenu />
 
           <button
             onClick={() => setOpen((value) => !value)}

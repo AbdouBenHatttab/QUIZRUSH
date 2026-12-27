@@ -5,7 +5,6 @@ from typing import Literal
 from pydantic import BaseModel, Field
 
 Difficulty = Literal["facile", "moyen", "difficile"]
-AnswerLetter = Literal["a", "b", "c", "d"]
 
 
 # --------------------------------------------------------------------------
@@ -77,28 +76,6 @@ class KickRequest(BaseModel):
 # --------------------------------------------------------------------------
 # Questions et reponses
 # --------------------------------------------------------------------------
-class QuestionPublic(BaseModel):
-    """Question envoyee aux joueurs : elle ne contient jamais la bonne reponse."""
-
-    id: str
-    index: int
-    total: int
-    text: str
-    options: dict[str, str]
-    category: str
-    difficulty: str
-
-
-class AnswerSubmit(BaseModel):
-    question_index: int
-    answer: AnswerLetter
-
-
-class AnswerResult(BaseModel):
-    accepted: bool
-    message: str = ""
-
-
 # --------------------------------------------------------------------------
 # Scores
 # --------------------------------------------------------------------------

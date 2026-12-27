@@ -1,11 +1,17 @@
 ﻿import { motion } from 'framer-motion'
 import { Crown, UserMinus, Wifi, WifiOff } from 'lucide-react'
+import { forwardRef } from 'react'
 import Avatar from './Avatar'
 
-/** Carte d'un joueur dans le salon d'attente. */
-export default function PlayerCard({ player, isMe, canKick, onKick }) {
+/**
+ * Carte d'un joueur dans le salon d'attente.
+ * forwardRef est necessaire : AnimatePresence en mode "popLayout"
+ * mesure l'element sortant et a donc besoin d'une reference.
+ */
+const PlayerCard = forwardRef(function PlayerCard({ player, isMe, canKick, onKick }, ref) {
   return (
     <motion.div
+      ref={ref}
       layout
       initial={{ opacity: 0, scale: 0.94, y: 10 }}
       animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -56,7 +62,9 @@ export default function PlayerCard({ player, isMe, canKick, onKick }) {
       )}
     </motion.div>
   )
-}
+})
+
+export default PlayerCard
 
 /** Emplacement libre en attente d'un joueur. */
 export function EmptySlot({ index }) {

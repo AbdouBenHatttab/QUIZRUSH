@@ -1,4 +1,4 @@
-# Commandes Redis utilisées dans QuizRush
+﻿# Commandes Redis utilisées dans QuizRush
 
 Ce document explique chaque commande Redis importante du projet, avec un
 exemple concret et l'endroit du code Python où elle est utilisée.
@@ -371,8 +371,8 @@ besoin pour un classement de jeu.
 (integer) 1        <- dernier dans l'autre sens
 ```
 
-Dans le code : `score_service.player_rank` et `score_service.global_rank`
-ajoutent 1 au résultat pour afficher un rang qui commence à 1.
+Dans le code : `score_service.global_rank` ajoute 1 au résultat pour afficher
+un rang qui commence à 1.
 
 ### ZSCORE
 
@@ -383,7 +383,8 @@ Score d'un seul joueur.
 "187"
 ```
 
-Dans le code : `score_service.player_score`.
+Commande d'inspection : elle permet de vérifier en console le score d'un
+joueur précis sans lire tout le classement.
 
 ---
 

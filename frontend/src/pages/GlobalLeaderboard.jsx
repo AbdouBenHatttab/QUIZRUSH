@@ -10,7 +10,8 @@ import { quizApi } from '../services/api'
 const MEDALS = ['#FFD36B', '#D8E0EC', '#D9995B']
 // Ordre d'affichage du podium : 2e, 1er, 3e
 const PODIUM_ORDER = [1, 0, 2]
-const PODIUM_HEIGHTS = ['h-20', 'h-28', 'h-14']
+// Hauteur des marches, indexee par la place reelle (0 = premier)
+const PODIUM_HEIGHTS = ['h-28', 'h-20', 'h-14']
 
 export default function GlobalLeaderboard() {
   const { player } = usePlayer()

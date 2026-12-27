@@ -79,7 +79,7 @@ export default function History() {
           />
         </div>
       ) : (
-        <ul className="grid gap-3 md:grid-cols-2">
+        <ul className="grid grid-cols-1 gap-3 md:grid-cols-2">
           {games.map((game) => {
             const meta = categoryMeta(game.category)
             const difficulty = difficultyMeta(game.difficulty)

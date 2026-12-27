@@ -129,14 +129,13 @@ async def _play_question(code: str, room: dict, index: int, total: int) -> bool:
         },
     )
 
-    # Attente : fin du temps imparti ou tous les joueurs ont repondu
-    while True:
-        now = time.time()
-        if now >= deadline:
-            break
-        answered = await score_service.answered_count(code, index)
-        current_players = await room_service.player_count(code)
-        if current_players > 0 and answered >= current_players:
+    # Attente : fin du temps imparti, ou tous les joueurs presents ont repondu.
+    # On n'attend que les joueurs reellement connectes : si quelqu'un a ferme
+    # son onglet, la partie ne reste pas bloquee jusqu'a la fin du chronometre.
+    while time.time() < deadline:
+        answered = await score_service.answered_players(code, index)
+        waiting_for = manager.connected_players(code) - answered
+        if not waiting_for and answered:
             break
         await asyncio.sleep(POLL_INTERVAL)
 
@@ -207,8 +206,10 @@ async def recover_state(code: str, player_id: str) -> dict:
             state["deadline"] = float(raw_deadline)
             state["server_time"] = time.time()
             state["duration"] = room["time_per_question"]
-            state["already_answered"] = await score_service.has_answered(code, index, player_id)
-            state["answered_count"] = await score_service.answered_count(code, index)
+            answered = await score_service.answered_players(code, index)
+            state["already_answered"] = player_id in answered
+            state["answered_ids"] = sorted(answered)
+            state["answered_count"] = len(answered)
 
     if room["status"] == "finished":
         state["results"] = await score_service.get_results(room["game_id"])

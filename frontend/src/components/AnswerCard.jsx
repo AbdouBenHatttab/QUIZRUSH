@@ -1,5 +1,5 @@
 ﻿import { Check, X } from 'lucide-react'
-import { useRef, useState } from 'react'
+import { memo, useRef, useState } from 'react'
 import { useSettings } from '../context/SettingsContext'
 
 // Chaque reponse a sa propre teinte, ce qui aide a les memoriser
@@ -14,15 +14,7 @@ const ACCENTS = {
  * Carte de reponse.
  * Etats : disponible, survol, selectionnee, verrouillee, correcte, incorrecte.
  */
-export default function AnswerCard({
-  letter,
-  text,
-  selected,
-  locked,
-  revealed,
-  isCorrect,
-  onSelect,
-}) {
+function AnswerCard({ letter, text, selected, locked, revealed, isCorrect, onSelect }) {
   const { motion } = useSettings()
   const ref = useRef(null)
   const [tilt, setTilt] = useState('')
@@ -48,7 +40,7 @@ export default function AnswerCard({
   return (
     <button
       ref={ref}
-      onClick={onSelect}
+      onClick={() => onSelect(letter)}
       disabled={locked}
       onMouseMove={handleMove}
       onMouseLeave={() => setTilt('')}
@@ -97,3 +89,5 @@ export default function AnswerCard({
     </button>
   )
 }
+
+export default memo(AnswerCard)

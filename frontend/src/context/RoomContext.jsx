@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
-import { loadSession, roomsApi } from '../services/api'
+import { errorMessage, loadSession, roomsApi } from '../services/api'
 import { RoomSocket } from '../services/websocket'
 import { useSound } from '../hooks/useSound'
 import { useToast } from './ToastContext'
@@ -12,7 +12,7 @@ const EMPTY_QUESTION = {
   deadline: null,
   serverTime: null,
   duration: null,
-  answeredCount: 0,
+  answeredIds: [],
   myAnswer: null,
   reveal: null,
 }
@@ -30,6 +30,7 @@ export function RoomProvider({ children }) {
   const play = useSound()
 
   const socketRef = useRef(null)
+  const autoJoined = useRef(false)
   const [connection, setConnection] = useState('connecting')
   const [room, setRoom] = useState(null)
   const [leaderboard, setLeaderboard] = useState([])
@@ -57,13 +58,25 @@ export function RoomProvider({ children }) {
     socket.on('socket_open', () => setConnection('online'))
     socket.on('socket_retry', () => setConnection('reconnecting'))
 
-    socket.on('socket_close', ({ code: closeCode }) => {
+    socket.on('socket_close', async ({ code: closeCode }) => {
       if (closeCode === 4404) {
         toast.error("Ce salon n'existe plus.")
         navigate('/', { replace: true })
       } else if (closeCode === 4403) {
-        toast.error("Vous ne faites pas partie de ce salon.")
-        navigate('/', { replace: true })
+        // Le joueur n'est pas encore dans le salon (lien partage, retour
+        // apres un depart). On tente de l'inscrire une seule fois.
+        if (autoJoined.current) {
+          navigate(`/?code=${code}`, { replace: true })
+          return
+        }
+        autoJoined.current = true
+        try {
+          await roomsApi.join(code)
+          socket.connect()
+        } catch (error) {
+          toast.error(errorMessage(error, 'Impossible de rejoindre ce salon.'))
+          navigate(`/?code=${code}`, { replace: true })
+        }
       } else if (closeCode === 4401) {
         toast.error('Session expirée, recréez un profil.')
         navigate('/', { replace: true })
@@ -84,8 +97,10 @@ export function RoomProvider({ children }) {
           deadline: state.deadline,
           serverTime: state.server_time,
           duration: state.duration,
-          answeredCount: state.answered_count ?? 0,
-          myAnswer: state.already_answered ? 'inconnue' : null,
+          answeredIds: state.answered_ids ?? [],
+          // On sait que le joueur a repondu, mais pas quel choix il a fait :
+          // l'interface se contente de verrouiller les cartes.
+          myAnswer: state.already_answered ? 'verrouillee' : null,
           reveal: null,
         })
         goTo('partie')
@@ -134,7 +149,7 @@ export function RoomProvider({ children }) {
         deadline: data.deadline,
         serverTime: data.server_time,
         duration: data.duration,
-        answeredCount: 0,
+        answeredIds: [],
         myAnswer: null,
         reveal: null,
       })
@@ -147,8 +162,13 @@ export function RoomProvider({ children }) {
 
     socket.on('answer_rejected', ({ reason }) => toast.warning(reason))
 
-    socket.on('player_answered', ({ answered_count: answered }) => {
-      setCurrent((state) => ({ ...state, answeredCount: answered }))
+    // On accumule les joueurs ayant repondu pour les signaler dans le classement
+    socket.on('player_answered', ({ player_id: answeredBy }) => {
+      setCurrent((state) =>
+        state.answeredIds.includes(answeredBy)
+          ? state
+          : { ...state, answeredIds: [...state.answeredIds, answeredBy] },
+      )
     })
 
     socket.on('question_ended', (data) => {
@@ -157,8 +177,6 @@ export function RoomProvider({ children }) {
       const outcome = data.outcomes?.[session.id]
       if (outcome) play(outcome.correct ? 'correct' : 'wrong')
     })
-
-    socket.on('leaderboard_updated', ({ leaderboard: updated }) => setLeaderboard(updated))
 
     socket.on('game_finished', ({ results: finalResults }) => {
       setResults(finalResults)
@@ -195,6 +213,16 @@ export function RoomProvider({ children }) {
     socketRef.current?.send('submit_answer', { question_index: questionIndex, answer })
   }, [])
 
+  /** Quitte le salon proprement, meme en pleine partie. */
+  const leaveRoom = useCallback(async () => {
+    try {
+      await roomsApi.leave(code)
+    } catch {
+      /* le salon a peut-etre deja disparu : on sort quand meme */
+    }
+    navigate('/')
+  }, [code, navigate])
+
   const me = useMemo(
     () => room?.players.find((player) => player.id === playerId) ?? null,
     [room, playerId],
@@ -213,9 +241,21 @@ export function RoomProvider({ children }) {
       results,
       current,
       submitAnswer,
-      setResults,
+      leaveRoom,
     }),
-    [code, room, me, playerId, connection, leaderboard, countdown, results, current, submitAnswer],
+    [
+      code,
+      room,
+      me,
+      playerId,
+      connection,
+      leaderboard,
+      countdown,
+      results,
+      current,
+      submitAnswer,
+      leaveRoom,
+    ],
   )
 
   return <RoomContext.Provider value={value}>{children}</RoomContext.Provider>

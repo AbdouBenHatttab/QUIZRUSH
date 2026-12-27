@@ -1,6 +1,6 @@
 import { ArrowRight, LogIn, Sparkles, Timer, Trophy, Users } from 'lucide-react'
-import { Suspense, lazy, useEffect, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Suspense, lazy, useEffect, useRef, useState } from 'react'
+import { useNavigate, useSearchParams } from 'react-router-dom'
 import Avatar, { AVATARS } from '../components/Avatar'
 import Button from '../components/Button'
 
@@ -26,6 +26,18 @@ export default function Home() {
   const [roomCode, setRoomCode] = useState('')
   const [busy, setBusy] = useState(null)
   const [topPlayers, setTopPlayers] = useState([])
+  const [searchParams] = useSearchParams()
+  const nameInput = useRef(null)
+
+  // Lien d'invitation : /?code=ABC123 pre-remplit le champ et met le
+  // curseur sur le pseudo, il ne reste qu'a cliquer sur Rejoindre.
+  useEffect(() => {
+    const invited = searchParams.get('code')
+    if (invited) {
+      setRoomCode(invited.toUpperCase().slice(0, 6))
+      nameInput.current?.focus()
+    }
+  }, [searchParams])
 
   useEffect(() => {
     if (player) {
@@ -73,7 +85,7 @@ export default function Home() {
 
   return (
     <div className="shell pb-20 pt-10 lg:pt-14">
-      <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-14">
+      <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-14">
         {/* ----- Colonne gauche : accroche et formulaire ----- */}
         <section className="order-2 lg:order-1">
           <span className="chip mb-6">
@@ -98,12 +110,18 @@ export default function Home() {
             </label>
             <input
               id="pseudo"
+              ref={nameInput}
               className="field"
               placeholder="Entrez votre pseudo"
               value={username}
               maxLength={18}
               onChange={(event) => setUsername(event.target.value)}
-              onKeyDown={(event) => event.key === 'Enter' && handleCreate()}
+              onKeyDown={(event) => {
+                if (event.key !== 'Enter') return
+                // Avec un code deja saisi, Entree rejoint la partie
+                if (roomCode.trim().length === 6) handleJoin()
+                else handleCreate()
+              }}
             />
 
             <p className="label mt-5">Choisissez votre avatar</p>
@@ -179,7 +197,7 @@ export default function Home() {
       </div>
 
       {/* ----- Les trois etapes du jeu ----- */}
-      <section className="mt-16 grid gap-4 sm:grid-cols-3">
+      <section className="mt-16 grid grid-cols-1 gap-4 sm:grid-cols-3">
         {STEPS.map((step, index) => (
           <article key={step.title} className="panel flex items-start gap-4 p-5">
             <span className="section-number shrink-0">{String(index + 1).padStart(2, '0')}</span>

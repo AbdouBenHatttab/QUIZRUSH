@@ -6,7 +6,6 @@ sa capacite quand deux joueurs cliquent exactement en meme temps.
 """
 
 import random
-import string
 import time
 import uuid
 

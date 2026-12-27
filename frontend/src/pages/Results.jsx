@@ -89,7 +89,7 @@ export default function Results() {
         </Suspense>
       </div>
 
-      <div className="relative z-10 grid gap-5 lg:grid-cols-[minmax(0,1fr)_330px]">
+      <div className="relative z-10 grid grid-cols-1 gap-5 lg:grid-cols-[minmax(0,1fr)_330px]">
         {/* ---------- Classement final ---------- */}
         <section className="panel overflow-hidden">
           <header className="border-b border-line/70 px-5 py-4">
