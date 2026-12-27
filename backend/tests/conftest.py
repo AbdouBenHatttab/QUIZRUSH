@@ -13,6 +13,10 @@ os.environ.setdefault("REDIS_DB", "1")
 os.environ.setdefault("REVEAL_DURATION", "0.3")
 os.environ.setdefault("COUNTDOWN_SECONDS", "1")
 os.environ.setdefault("AUTO_SEED", "true")
+# TTL raccourci : on verifie l'expiration sans attendre une heure.
+# En production SESSION_TTL vaut 3600 (voir app/config.py).
+os.environ.setdefault("SESSION_TTL", "60")
+TEST_SESSION_TTL = int(os.environ["SESSION_TTL"])
 
 import pytest
 from starlette.testclient import TestClient

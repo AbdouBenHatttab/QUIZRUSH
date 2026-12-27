@@ -99,16 +99,24 @@ async def create_room(host_id: str, config: RoomCreate) -> str:
 
 
 async def touch_room(code: str) -> None:
-    """Rafraichit le TTL du salon : un salon actif ne doit pas expirer."""
+    """Repousse l'expiration de toutes les cles du salon.
+
+    Appelee a chaque activite reelle (creation, arrivee, depart, nouvelle
+    question) : tant qu'une partie se joue, aucune de ses cles ne peut
+    disparaitre. La deadline est volontairement exclue, elle garde son
+    propre delai court, independant de l'heure de session.
+    """
     redis = get_redis()
+    raw_count = await redis.hget(Keys.room(code), "question_count")
+    question_count = int(raw_count or 0)
+    player_ids = await get_player_ids(code)
+
+    deadline_key = Keys.room_deadline(code)
     pipe = redis.pipeline()
-    for key in (
-        Keys.room(code),
-        Keys.room_players(code),
-        Keys.room_scores(code),
-        Keys.room_questions(code),
-    ):
-        pipe.expire(key, settings.room_ttl)
+    for key in temporary_room_keys(code, question_count, player_ids):
+        if key != deadline_key:
+            # EXPIRE sur une cle absente ne fait rien : c'est sans risque
+            pipe.expire(key, settings.session_ttl)
     await pipe.execute()
 
 
@@ -191,19 +199,6 @@ async def delete_room(code: str, question_count: int, player_ids: list[str]) -> 
     await get_redis().delete(*keys)
 
 
-async def expire_game_data(code: str, question_count: int, player_ids: list[str]) -> None:
-    """Applique un TTL sur les donnees de partie apres la fin du jeu.
-
-    EXPIRE est pose sur chaque cle individuellement : Redis n'a pas de
-    notion de "groupe de cles".
-    """
-    redis = get_redis()
-    pipe = redis.pipeline()
-    for key in temporary_room_keys(code, question_count, player_ids):
-        pipe.expire(key, settings.game_data_ttl)
-    await pipe.execute()
-
-
 async def claim_start(code: str, host_id: str) -> int:
     """Passe le salon en 'starting'. Un seul appel peut reussir."""
     result = await get_redis().eval(
@@ -231,7 +226,7 @@ async def prepare_questions(code: str, room: dict) -> int:
 
     await redis.delete(Keys.room_questions(code))
     await redis.rpush(Keys.room_questions(code), *question_ids)
-    await redis.expire(Keys.room_questions(code), settings.room_ttl)
+    await redis.expire(Keys.room_questions(code), settings.session_ttl)
     return len(question_ids)
 
 

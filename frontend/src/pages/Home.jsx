@@ -1,4 +1,4 @@
-import { ArrowRight, LogIn, Sparkles, Timer, Trophy, Users } from 'lucide-react'
+import { ArrowRight, Clock, LogIn, Sparkles, Timer, Users } from 'lucide-react'
 import { Suspense, lazy, useEffect, useRef, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import Avatar, { AVATARS } from '../components/Avatar'
@@ -8,12 +8,12 @@ import Button from '../components/Button'
 const HeroScene = lazy(() => import('../components/three/HeroScene'))
 import { usePlayer } from '../context/PlayerContext'
 import { useToast } from '../context/ToastContext'
-import { errorMessage, quizApi, roomsApi } from '../services/api'
+import { errorMessage, roomsApi } from '../services/api'
 
 const STEPS = [
   { icon: Users, title: 'Créez ou rejoignez', text: 'Un code à six caractères suffit pour réunir vos amis.' },
   { icon: Timer, title: 'Répondez vite', text: 'Plus vous répondez tôt, plus vous marquez de points.' },
-  { icon: Trophy, title: 'Dominez le classement', text: 'Vos scores sont cumulés dans le classement global.' },
+  { icon: Clock, title: 'Session d\'une heure', text: 'Profil et parties sont effacés automatiquement après une heure.' },
 ]
 
 export default function Home() {
@@ -25,9 +25,11 @@ export default function Home() {
   const [avatar, setAvatar] = useState('bolt')
   const [roomCode, setRoomCode] = useState('')
   const [busy, setBusy] = useState(null)
-  const [topPlayers, setTopPlayers] = useState([])
   const [searchParams] = useSearchParams()
   const nameInput = useRef(null)
+
+  // Session expiree : on previent le joueur et on l'invite a repartir
+  const expired = searchParams.get('expire') === '1'
 
   // Lien d'invitation : /?code=ABC123 pre-remplit le champ et met le
   // curseur sur le pseudo, il ne reste qu'a cliquer sur Rejoindre.
@@ -45,11 +47,6 @@ export default function Home() {
       setAvatar(player.avatar)
     }
   }, [player])
-
-  // Classement reel lu depuis Redis
-  useEffect(() => {
-    quizApi.leaderboard(5).then(setTopPlayers).catch(() => {})
-  }, [])
 
   const validName = username.trim().length >= 2
 
@@ -136,6 +133,18 @@ export default function Home() {
             Créez un salon, partagez le code et répondez plus vite que les autres.
             Chaque seconde gagnée vaut des points.
           </p>
+
+          {/* Message affiche quand la session d'une heure a expire */}
+          {expired && (
+            <div className="mt-6 flex items-start gap-3 rounded-xl border border-warning/40 bg-warning/10 px-4 py-3">
+              <Clock size={16} className="mt-0.5 shrink-0 text-warning" />
+              <p className="text-[13.5px] leading-relaxed text-warning">
+                Votre session a expiré après une heure d’inactivité.
+                <br />
+                Veuillez choisir un nouveau pseudo pour continuer.
+              </p>
+            </div>
+          )}
 
           <div className="panel panel-topline mt-8 p-5 sm:p-6">
             <label className="label" htmlFor="pseudo">
@@ -246,39 +255,6 @@ export default function Home() {
         ))}
       </section>
 
-      {/* ----- Classement global compact (donnees reelles) ----- */}
-      {topPlayers.length > 0 && (
-        <section className="panel mt-6 overflow-hidden">
-          <header className="flex items-center justify-between border-b border-line/70 px-5 py-4">
-            <h2 className="flex items-center gap-2 font-display text-[15px] font-semibold">
-              <Trophy size={15} className="text-warning" />
-              Meilleurs joueurs
-            </h2>
-            <button
-              onClick={() => navigate('/classement')}
-              className="font-mono text-[11px] uppercase tracking-wider text-purple-soft transition-colors hover:text-cyan"
-            >
-              Tout voir
-            </button>
-          </header>
-
-          <ul className="divide-y divide-line/60">
-            {topPlayers.map((entry) => (
-              <li key={entry.player_id} className="flex items-center gap-3 px-5 py-3">
-                <span className="w-5 font-mono text-[13px] font-bold text-faint">{entry.rank}</span>
-                <Avatar id={entry.avatar} size="xs" />
-                <span className="flex-1 truncate text-[14px]">{entry.username}</span>
-                <span className="font-mono text-[11px] text-faint">
-                  {entry.victories} victoire{entry.victories > 1 ? 's' : ''}
-                </span>
-                <span className="w-16 text-right font-mono text-sm font-bold tabular-nums">
-                  {entry.score}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
     </div>
   )
 }

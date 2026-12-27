@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { Check, ChevronDown, History, Trophy } from 'lucide-react'
+import { Check, ChevronDown, History } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Avatar, { AVATARS } from './Avatar'
@@ -88,18 +88,14 @@ export default function ProfileMenu() {
             transition={{ duration: 0.16 }}
             className="panel absolute right-0 top-12 z-50 w-72 p-4"
           >
-            {/* Statistiques reelles du joueur */}
+            {/* Profil temporaire : il disparait apres une heure d'inactivite */}
             <div className="mb-4 flex items-center gap-3">
               <Avatar id={player.avatar} size="md" ring />
               <div className="min-w-0">
                 <p className="truncate font-display text-[15px] font-semibold">
                   {player.username}
                 </p>
-                <p className="font-mono text-[11px] text-faint">
-                  {player.total_score} pts · {player.games_played} partie
-                  {player.games_played > 1 ? 's' : ''} · {player.victories} victoire
-                  {player.victories > 1 ? 's' : ''}
-                </p>
+                <p className="font-mono text-[11px] text-faint">Profil de session</p>
               </div>
             </div>
 
@@ -145,8 +141,11 @@ export default function ProfileMenu() {
             </div>
 
             <div className="mt-4 flex flex-col gap-0.5 border-t border-line/70 pt-3">
-              <MenuLink icon={Trophy} label="Classement global" onClick={() => go('/classement')} />
               <MenuLink icon={History} label="Mon historique" onClick={() => go('/historique')} />
+              <p className="px-2 pb-1 pt-2 text-[11px] leading-snug text-faint">
+                Votre profil et vos parties sont conservés une heure, puis effacés
+                automatiquement.
+              </p>
             </div>
           </motion.div>
         )}

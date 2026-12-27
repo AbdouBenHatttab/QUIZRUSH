@@ -13,7 +13,10 @@ def test_creation_de_profil_joueur(client):
     player = create_player(client, "Amine")
     profile = client.get(f"/users/{player['id']}").json()
     assert profile["username"] == "Amine"
-    assert profile["games_played"] == 0
+    assert profile["avatar"] == "bolt"
+    # Le profil est volontairement minimal : aucune statistique permanente
+    assert "games_played" not in profile
+    assert "total_score" not in profile
 
 
 def test_pseudo_trop_court_est_refuse(client):
@@ -168,8 +171,24 @@ def test_quitter_un_salon_transfere_le_role_d_hote(client):
     assert salon["host_id"] == invite["id"]
 
 
-def test_classement_global_est_accessible(client):
-    create_player(client, "Classement")
-    response = client.get("/leaderboard")
-    assert response.status_code == 200
-    assert isinstance(response.json(), list)
+def test_chaque_salon_a_son_propre_classement(client):
+    """Le classement est propre a la partie : aucun cumul entre salons."""
+    a1 = create_player(client, "ScoreA1")
+    a2 = create_player(client, "ScoreA2")
+    b1 = create_player(client, "ScoreB1")
+
+    code_a = client.post(
+        "/rooms", json={"name": "Salon A", "question_count": 5}, headers=a1["headers"]
+    ).json()["code"]
+    client.post(f"/rooms/{code_a}/join", headers=a2["headers"])
+    code_b = client.post(
+        "/rooms", json={"name": "Salon B", "question_count": 5}, headers=b1["headers"]
+    ).json()["code"]
+
+    scores_a = client.get(f"/rooms/{code_a}/scores").json()
+    scores_b = client.get(f"/rooms/{code_b}/scores").json()
+
+    assert {entry["username"] for entry in scores_a} == {"ScoreA1", "ScoreA2"}
+    assert {entry["username"] for entry in scores_b} == {"ScoreB1"}
+    # Toute nouvelle partie demarre a zero
+    assert all(entry["score"] == 0 for entry in scores_a + scores_b)

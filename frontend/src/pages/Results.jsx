@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
-import { Crown, Home, Loader2, RotateCcw, Target, Timer, Trophy } from 'lucide-react'
-import { Suspense, lazy, useEffect, useState } from 'react'
+import { Crown, History, Home, Loader2, RotateCcw, Target, Timer, Trophy } from 'lucide-react'
+import { Suspense, lazy, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Avatar from '../components/Avatar'
 import Button from '../components/Button'
@@ -9,22 +9,15 @@ import Confetti from '../components/Confetti'
 // Le podium 3D est charge uniquement sur cette page
 const Podium3D = lazy(() => import('../components/three/Podium3D'))
 import { categoryMeta, difficultyMeta } from '../categories'
-import { usePlayer } from '../context/PlayerContext'
 import { useRoom } from '../context/RoomContext'
 import { useToast } from '../context/ToastContext'
 import { errorMessage, roomsApi } from '../services/api'
 
 export default function Results() {
   const { code, results, playerId, isHost } = useRoom()
-  const { refresh } = usePlayer()
   const navigate = useNavigate()
   const toast = useToast()
   const [replaying, setReplaying] = useState(false)
-
-  // Les statistiques du joueur ont change : on les recharge depuis Redis
-  useEffect(() => {
-    if (results) refresh().catch(() => {})
-  }, [results, refresh])
 
   if (!results) {
     return (
@@ -182,8 +175,8 @@ export default function Results() {
                 L'hôte peut relancer une nouvelle partie
               </div>
             )}
-            <Button variant="secondary" icon={Trophy} onClick={() => navigate('/classement')}>
-              Voir le classement
+            <Button variant="secondary" icon={History} onClick={() => navigate('/historique')}>
+              Voir mon historique
             </Button>
             <Button variant="ghost" icon={Home} onClick={() => navigate('/')}>
               Retour à l'accueil

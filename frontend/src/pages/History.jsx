@@ -1,4 +1,4 @@
-import { Clock, History as HistoryIcon, Loader2, Target } from 'lucide-react'
+import { History as HistoryIcon, Loader2 } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Button from '../components/Button'
@@ -48,15 +48,14 @@ export default function History() {
   return (
     <div className="shell pb-20 pt-8">
       <header className="mb-8">
-        <p className="eyebrow mb-2">Vos parties</p>
+        <p className="eyebrow mb-2">Session en cours</p>
         <h1 className="font-display text-[30px] font-bold tracking-tight sm:text-[36px]">
           <span className="text-gradient">Historique</span>
         </h1>
         {player && (
           <p className="mt-2 text-[14px] text-muted">
-            {player.username} · {player.games_played} partie
-            {player.games_played > 1 ? 's' : ''} jouée{player.games_played > 1 ? 's' : ''} ·{' '}
-            {player.victories} victoire{player.victories > 1 ? 's' : ''}
+            {player.username} · {games.length} partie{games.length > 1 ? 's' : ''} jouée
+            {games.length > 1 ? 's' : ''} pendant cette session
           </p>
         )}
       </header>
@@ -68,7 +67,7 @@ export default function History() {
             title="Aucune partie pour le moment"
             description={
               player
-                ? "Vos parties terminées apparaîtront ici avec votre score, votre position et votre précision."
+                ? "Les parties terminées pendant cette session apparaîtront ici avec votre score et votre position. Elles sont effacées après une heure."
                 : 'Créez un pseudo depuis l\'accueil pour commencer à jouer et suivre vos résultats.'
             }
             action={
@@ -115,18 +114,10 @@ export default function History() {
                       {game.rank}
                       <sup>{game.rank === 1 ? 'er' : 'e'}</sup>
                     </span>
-                    / {game.players} joueurs
+                    sur {game.players} joueur{game.players > 1 ? 's' : ''}
                   </span>
                   <span className="chip" style={{ borderColor: `${difficulty.color}55` }}>
                     {difficulty.label}
-                  </span>
-                  <span className="chip">
-                    <Target size={11} />
-                    {game.accuracy} %
-                  </span>
-                  <span className="chip">
-                    <Clock size={11} />
-                    {game.average_time} s
                   </span>
                 </div>
 

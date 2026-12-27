@@ -73,7 +73,7 @@ async def _run_game(code: str) -> None:
         await asyncio.sleep(0.8)
 
         await room_service.set_status(code, "playing")
-        await get_redis().set(Keys.room_started_at(code), str(time.time()), ex=settings.room_ttl)
+        await get_redis().set(Keys.room_started_at(code), str(time.time()), ex=settings.session_ttl)
 
         for index in range(prepared):
             still_playing = await _play_question(code, room, index, prepared)
@@ -111,10 +111,14 @@ async def _play_question(code: str, room: dict, index: int, total: int) -> bool:
     duration = room["time_per_question"]
     deadline = time.time() + duration + QUESTION_LEAD
 
-    # La deadline vit dans Redis : c'est la reference unique pour tous
+    # La deadline vit dans Redis : c'est la reference unique pour tous.
+    # Son delai est court et independant de l'heure de session.
     await redis.hset(Keys.room(code), "current_question", str(index))
     await redis.set(Keys.room_deadline(code), str(deadline), ex=duration + 30)
     await redis.delete(Keys.answered(code, index), Keys.answers(code, index))
+
+    # La partie est active : on repousse l'expiration de toutes ses cles
+    await room_service.touch_room(code)
 
     await manager.broadcast(
         code,
@@ -169,8 +173,7 @@ async def _finish_game(code: str) -> None:
     await room_service.set_status(code, "finished")
     await manager.broadcast(code, "game_finished", {"results": results})
 
-    # Les donnees de partie ne sont plus utiles : on leur pose un TTL
-    await room_service.expire_game_data(code, room["question_count"], player_ids)
+    # Partie terminee : toutes ses cles expirent une heure plus tard
     await room_service.touch_room(code)
 
 

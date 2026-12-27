@@ -9,6 +9,7 @@ from .config import settings
 from .redis_client import close_redis, ping
 from .routes import questions, rooms, scores, users, websocket
 from .seed import seed
+from .services import maintenance
 from .services.timer_service import stop_all
 from .services.websocket_manager import manager
 
@@ -19,6 +20,9 @@ async def lifespan(app: FastAPI):
     if settings.auto_seed:
         result = await seed()
         print(f"[seed] questions importees={result['imported']} ignorees={result['skipped']}")
+    # Remet en conformite une base creee par une version precedente
+    cleaned = await maintenance.normalize()
+    print(f"[maintenance] {cleaned}")
     await manager.start_listener()
     yield
     stop_all()

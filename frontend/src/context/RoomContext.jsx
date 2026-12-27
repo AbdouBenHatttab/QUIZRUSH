@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
-import { errorMessage, loadSession, roomsApi } from '../services/api'
+import { errorMessage, handleExpiredSession, loadSession, roomsApi } from '../services/api'
 import { RoomSocket } from '../services/websocket'
 import { useSound } from '../hooks/useSound'
 import { useToast } from './ToastContext'
@@ -60,7 +60,8 @@ export function RoomProvider({ children }) {
 
     socket.on('socket_close', async ({ code: closeCode }) => {
       if (closeCode === 4404) {
-        toast.error("Ce salon n'existe plus.")
+        // Salon inconnu ou expire apres une heure
+        toast.error("Ce salon n'existe plus ou a expiré.")
         navigate('/', { replace: true })
       } else if (closeCode === 4403) {
         // Le joueur n'est pas encore dans le salon (lien partage, retour
@@ -78,8 +79,8 @@ export function RoomProvider({ children }) {
           navigate(`/?code=${code}`, { replace: true })
         }
       } else if (closeCode === 4401) {
-        toast.error('Session expirée, recréez un profil.')
-        navigate('/', { replace: true })
+        // Session expiree : l'accueil affiche le message et le formulaire
+        handleExpiredSession()
       } else {
         setConnection('offline')
       }

@@ -32,6 +32,22 @@ api.interceptors.request.use((config) => {
   return config
 })
 
+/** Efface la session locale et renvoie a l'accueil avec un message. */
+export function handleExpiredSession() {
+  clearSession()
+  if (!window.location.pathname.startsWith('/') || window.location.search.includes('expire=1')) return
+  window.location.href = '/?expire=1'
+}
+
+// Une session expiree (401) ramene toujours le joueur a l'accueil
+api.interceptors.response.use(
+  (response) => response,
+  (error) => {
+    if (error?.response?.status === 401) handleExpiredSession()
+    return Promise.reject(error)
+  },
+)
+
 /** Transforme une erreur axios en message francais lisible. */
 export function errorMessage(error, fallback = 'Une erreur est survenue.') {
   const detail = error?.response?.data?.detail
@@ -66,6 +82,5 @@ export const roomsApi = {
 
 export const quizApi = {
   categories: () => api.get('/categories').then((r) => r.data),
-  leaderboard: (limit = 50) => api.get('/leaderboard', { params: { limit } }).then((r) => r.data),
   results: (gameId) => api.get(`/games/${gameId}/results`).then((r) => r.data),
 }

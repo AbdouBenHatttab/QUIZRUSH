@@ -150,29 +150,32 @@ def test_partie_complete_a_deux_joueurs(client):
         assert gagnant["correct"] + gagnant["wrong"] + gagnant["missed"] == 5
         assert 0 <= gagnant["accuracy"] <= 100
 
-    # ---- Donnees persistantes apres la partie
+    # ---- Donnees disponibles apres la partie
     resultats_api = client.get(f"/games/{resultats['game_id']}/results")
     assert resultats_api.status_code == 200
     assert resultats_api.json()["ranking"][0]["username"] == gagnant["username"]
 
+    # L'historique ne contient que les parties de la session en cours
     historique = client.get(f"/users/{hote['id']}/history").json()
     assert len(historique) == 1
     assert historique[0]["game_id"] == resultats["game_id"]
     assert historique[0]["players"] == 2
+    assert historique[0]["rank"] in (1, 2)
 
-    classement = client.get("/leaderboard").json()
-    identifiants = {entry["player_id"] for entry in classement}
-    assert hote["id"] in identifiants and invite["id"] in identifiants
+    # Toutes les cles temporaires expirent, y compris profil et historique
+    for cle in (
+        f"room:{code}",
+        f"room:{code}:scores",
+        f"room:{code}:question:0:answered",
+        f"room:{code}:question:0:answers",
+        f"game:{resultats['game_id']}:results",
+        f"user:{hote['id']}",
+        f"user:{hote['id']}:history",
+    ):
+        assert RAW.ttl(cle) > 0, f"{cle} doit avoir un TTL"
 
-    profil = client.get(f"/users/{hote['id']}").json()
-    assert profil["games_played"] == 1
-
-    # Les donnees temporaires de la partie recoivent un TTL
-    assert RAW.ttl(f"room:{code}:scores") > 0
-    assert RAW.ttl(f"room:{code}:question:0:answered") > 0
-    # Les donnees persistantes n'expirent pas
-    assert RAW.ttl(f"user:{hote['id']}") == -1
-    assert RAW.ttl("leaderboard:global") == -1
+    # Les questions restent permanentes
+    assert RAW.ttl("questions:informatique:facile") == -1
 
 
 def test_rejouer_remet_les_scores_a_zero(client):

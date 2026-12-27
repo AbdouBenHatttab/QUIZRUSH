@@ -1,5 +1,5 @@
 ﻿import { motion } from 'framer-motion'
-import { History, Menu, Plus, Trophy, X } from 'lucide-react'
+import { History, Home, Menu, Plus, X } from 'lucide-react'
 import { useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { usePlayer } from '../context/PlayerContext'
@@ -8,10 +8,10 @@ import Logo from './Logo'
 import ProfileMenu from './ProfileMenu'
 import SettingsMenu from './SettingsMenu'
 
+// L'historique ne montre que les parties de la session en cours.
 const LINKS = [
-  { to: '/', label: 'Accueil', end: true },
+  { to: '/', label: 'Accueil', end: true, icon: Home },
   { to: '/creer', label: 'Créer une partie', icon: Plus },
-  { to: '/classement', label: 'Classement', icon: Trophy },
   { to: '/historique', label: 'Historique', icon: History },
 ]
 
@@ -80,9 +80,7 @@ export default function Navbar() {
                 <Avatar id={player.avatar} size="sm" />
                 <div>
                   <p className="text-sm font-medium">{player.username}</p>
-                  <p className="font-mono text-[11px] text-faint">
-                    {player.total_score} pts · {player.games_played} parties
-                  </p>
+                  <p className="font-mono text-[11px] text-faint">Profil de session</p>
                 </div>
               </div>
             )}

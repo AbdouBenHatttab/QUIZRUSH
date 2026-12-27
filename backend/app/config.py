@@ -17,10 +17,11 @@ class Settings:
         "CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173"
     ).split(",")
 
-    # Duree de vie des donnees temporaires (en secondes)
-    room_ttl: int = int(os.getenv("ROOM_TTL", "1800"))          # salon inactif : 30 minutes
-    game_data_ttl: int = int(os.getenv("GAME_DATA_TTL", "3600"))  # donnees de partie : 1 heure
-    session_ttl: int = int(os.getenv("SESSION_TTL", "604800"))    # session joueur : 7 jours
+    # Duree de vie unique de toutes les donnees temporaires : 1 heure.
+    # QuizRush est une application de session : profils, salons, scores et
+    # historiques disparaissent seuls apres une heure sans activite.
+    # Seules les questions et leurs index sont permanents.
+    session_ttl: int = int(os.getenv("SESSION_TTL", "3600"))
 
     # Regles de jeu
     reveal_duration: float = float(os.getenv("REVEAL_DURATION", "3.5"))

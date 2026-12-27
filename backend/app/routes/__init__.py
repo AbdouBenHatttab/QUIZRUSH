@@ -10,11 +10,14 @@ async def current_player_id(x_session_token: str | None = Header(default=None)) 
 
     Le jeton n'est jamais renvoye par les routes publiques : il reste
     prive, stocke uniquement dans l'onglet du navigateur du joueur.
+
+    resolve_session repousse aussi l'expiration du profil : une activite
+    reelle du joueur suffit a garder sa session vivante.
     """
     player_id = await user_service.resolve_session(x_session_token)
     if not player_id:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Session invalide ou expiree.",
+            detail="Votre session a expire apres une heure d'inactivite.",
         )
     return player_id

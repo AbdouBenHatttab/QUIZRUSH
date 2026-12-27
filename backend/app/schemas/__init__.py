@@ -16,12 +16,11 @@ class UserCreate(BaseModel):
 
 
 class UserPublic(BaseModel):
+    """Profil temporaire : aucune statistique permanente n'est conservee."""
+
     id: str
     username: str
     avatar: str
-    games_played: int = 0
-    total_score: int = 0
-    victories: int = 0
     created_at: float = 0.0
 
 
@@ -80,13 +79,13 @@ class KickRequest(BaseModel):
 # Scores
 # --------------------------------------------------------------------------
 class ScoreEntry(BaseModel):
+    """Une ligne du classement d'une partie."""
+
     rank: int
     player_id: str
     username: str
     avatar: str
     score: int
-    games_played: int = 0
-    victories: int = 0
 
 
 class GameResultEntry(BaseModel):

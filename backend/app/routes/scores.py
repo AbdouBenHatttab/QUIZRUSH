@@ -1,32 +1,21 @@
-"""Routes liees aux classements et aux resultats de parties."""
+"""Routes liees aux resultats des parties.
 
-from fastapi import APIRouter, HTTPException, Query
+Il n'existe plus de classement global : chaque partie a son propre
+classement, independant des parties precedentes.
+"""
 
-from ..schemas import GameResults, ScoreEntry
+from fastapi import APIRouter, HTTPException
+
+from ..schemas import GameResults
 from ..services import score_service
 
-router = APIRouter(tags=["Classements"])
-
-
-@router.get("/leaderboard", response_model=list[ScoreEntry])
-async def get_leaderboard(limit: int = Query(default=50, ge=1, le=100)):
-    """Classement global persistant (Redis Sorted Set)."""
-    return await score_service.global_leaderboard(limit)
-
-
-@router.get("/leaderboard/{player_id}/rank")
-async def get_player_rank(player_id: str):
-    """Position d'un joueur dans le classement global (ZREVRANK)."""
-    rank = await score_service.global_rank(player_id)
-    if rank is None:
-        raise HTTPException(status_code=404, detail="Joueur absent du classement.")
-    return {"player_id": player_id, "rank": rank}
+router = APIRouter(tags=["Resultats"])
 
 
 @router.get("/games/{game_id}/results", response_model=GameResults)
 async def get_game_results(game_id: str):
-    """Resultats finaux d'une partie terminee."""
+    """Resultats finaux d'une partie terminee (disponibles pendant 1 heure)."""
     results = await score_service.get_results(game_id)
     if results is None:
-        raise HTTPException(status_code=404, detail="Resultats introuvables.")
+        raise HTTPException(status_code=404, detail="Resultats introuvables ou expires.")
     return results

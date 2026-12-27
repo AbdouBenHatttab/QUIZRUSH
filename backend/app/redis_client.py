@@ -109,14 +109,10 @@ class Keys:
     def room_events(code: str) -> str:
         return f"room:{code}:events"                     # Canal PUB/SUB
 
-    # Resultats et classement (persistant)
+    # Resultats d'une partie terminee (temporaire, 1 heure)
     @staticmethod
     def game_results(game_id: str) -> str:
         return f"game:{game_id}:results"                 # HASH
-
-    @staticmethod
-    def global_leaderboard() -> str:
-        return "leaderboard:global"                      # SORTED SET
 
 
 def temporary_room_keys(code: str, question_count: int, player_ids: list[str]) -> list[str]:

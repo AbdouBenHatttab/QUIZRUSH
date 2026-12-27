@@ -9,6 +9,7 @@ Regle de calcul (toujours faite cote serveur) :
 import json
 import time
 
+from ..config import settings
 from ..redis_client import Keys, get_redis
 from . import user_service
 
@@ -160,46 +161,14 @@ async def room_leaderboard(code: str) -> list[dict]:
     return leaderboard
 
 
-async def global_leaderboard(limit: int = 100) -> list[dict]:
-    """ZREVRANGE sur le classement global persistant.
-
-    Seuls les joueurs ayant termine au moins une partie sont classes :
-    un profil tout juste cree ne doit pas occuper une place.
-    """
-    redis = get_redis()
-    rows = await redis.zrevrange(Keys.global_leaderboard(), 0, -1, withscores=True)
-    profiles = await user_service.get_users([player_id for player_id, _ in rows])
-
-    result = []
-    rank = 0
-    for player_id, score in rows:
-        profile = profiles.get(player_id)
-        if profile is None or profile.games_played == 0:
-            continue
-        rank += 1
-        if rank > limit:
-            break
-        result.append(
-            {
-                "rank": rank,
-                "player_id": player_id,
-                "username": profile.username,
-                "avatar": profile.avatar,
-                "score": int(score),
-                "games_played": profile.games_played,
-                "victories": profile.victories,
-            }
-        )
-    return result
-
-
-async def global_rank(player_id: str) -> int | None:
-    rank = await get_redis().zrevrank(Keys.global_leaderboard(), player_id)
+async def player_rank(code: str, player_id: str) -> int | None:
+    """ZREVRANK : position d'un joueur dans sa partie, sans lire tout le classement."""
+    rank = await get_redis().zrevrank(Keys.room_scores(code), player_id)
     return None if rank is None else rank + 1
 
 
 async def build_results(code: str, room: dict, player_ids: list[str]) -> dict:
-    """Construit le resultat final et met a jour les donnees persistantes.
+    """Construit le resultat final de la partie et l'ajoute a l'historique.
 
     HSETNX sert de garde : les resultats d'une partie ne sont ecrits
     qu'une seule fois, meme si deux taches terminent la partie.
@@ -263,8 +232,11 @@ async def build_results(code: str, room: dict, player_ids: list[str]) -> dict:
         },
     )
 
-    # Mise a jour des profils et de l'historique de chaque joueur
-    best_score = ranking[0]["score"] if ranking else 0
+    # Les resultats sont temporaires eux aussi : ils disparaissent une
+    # heure apres la fin de la partie.
+    await redis.expire(Keys.game_results(game_id), settings.session_ttl)
+
+    # Historique de session de chaque joueur
     for entry in ranking:
         history_entry = json.dumps(
             {
@@ -283,10 +255,7 @@ async def build_results(code: str, room: dict, player_ids: list[str]) -> dict:
             },
             ensure_ascii=False,
         )
-        is_winner = entry["rank"] == 1 and entry["score"] == best_score and len(ranking) > 1
-        await user_service.record_game_result(
-            entry["player_id"], entry["score"], is_winner, history_entry
-        )
+        await user_service.record_game_result(entry["player_id"], history_entry)
 
     return results
 

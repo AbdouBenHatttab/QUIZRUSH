@@ -5,7 +5,6 @@ import Navbar from './components/Navbar'
 import { RoomProvider } from './context/RoomContext'
 import CreateRoom from './pages/CreateRoom'
 import Game from './pages/Game'
-import GlobalLeaderboard from './pages/GlobalLeaderboard'
 import History from './pages/History'
 import Home from './pages/Home'
 import Lobby from './pages/Lobby'
@@ -50,7 +49,6 @@ export default function App() {
         <Routes location={location} key={location.pathname}>
           <Route path="/" element={<Page><Home /></Page>} />
           <Route path="/creer" element={<Page><CreateRoom /></Page>} />
-          <Route path="/classement" element={<Page><GlobalLeaderboard /></Page>} />
           <Route path="/historique" element={<Page><History /></Page>} />
 
           <Route path="/r/:code" element={<RoomLayout />}>
